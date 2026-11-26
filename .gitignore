@@ -1,0 +1,36 @@
+
+# Python environments and caches
+.venv/
+.venv-inference/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Frontend dependencies and generated build
+node_modules/
+dist/
+
+# Local secrets and assistant settings
+.env
+.env.*
+!.env.example
+.claude/
+*.pem
+*.key
+
+# Uploaded photos and local database
+backend/uploads/
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# Mac files, logs and backup copies
+.DS_Store
+*.log
+*.zip
+*.before-env
+frontend/src-backup/
+frontend/vite.config.backup.js
+backend/main copy.py

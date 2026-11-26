@@ -1,0 +1,13 @@
+BACKEND INTEGRATION — give this file to Claude with your backend/model.py.
+Copy crop_disease_model.keras, class_names.json, metadata.json to backend/models/.
+Install compatible TensorFlow/Keras in a separate local Python environment.
+Load the model with compile=False and labels from class_names.json in their saved order.
+Input must be RGB float32 pixels 0..255 resized to 224x224 with tf.image.resize(method='bilinear').
+Normalization is already embedded: REMOVE external preprocess_input and division by 255.
+Load once at startup; demo mode must depend on successful loading, not file existence.
+Show a clear model-load error if loading fails; never generate substitute predictions.
+Use argmax to index class_names.json. Convert probabilities to percentages exactly once.
+Check treatment dictionary keys match the exported class strings.
+Restart the backend after copying files. Test a held-out image through POST /predict.
+Compare the backend output with Colab on the exact same image.
+The exported model is trained for only three tomato categories; it is not a general plant detector.

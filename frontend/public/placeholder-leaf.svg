@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" stroke="#CBD5E0" strokeWidth="1.5">
+  <path d="M100 10C150 10 170 50 170 50C190 70 180 120 150 150C120 180 80 170 50 150C20 120 10 70 30 50C50 30 100 10 100 10Z" fill="#F7FAFC" />
+  <path d="M100 10L100 150" stroke="#CBD5E0" strokeWidth="1" />
+  <path d="M100 50L140 100" stroke="#CBD5E0" strokeWidth="0.5" opacity="0.5" />
+  <path d="M100 50L60 100" stroke="#CBD5E0" strokeWidth="0.5" opacity="0.5" />
+  <path d="M100 100L130 140" stroke="#CBD5E0" strokeWidth="0.5" opacity="0.5" />
+  <path d="M100 100L70 140" stroke="#CBD5E0" strokeWidth="0.5" opacity="0.5" />
+  <text x="100" y="175" text-anchor="middle" font-family="system-ui" font-size="12" fill="#A0AEC0">No Image</text>
+</svg>

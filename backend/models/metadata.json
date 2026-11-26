@@ -1,0 +1,31 @@
+{
+  "image_size": [
+    224,
+    224
+  ],
+  "color_mode": "RGB",
+  "input_dtype": "float32",
+  "input_range": [
+    0,
+    255
+  ],
+  "resize_method": "bilinear",
+  "preprocessing": "embedded Rescaling(1/127.5, offset=-1); feed RGB pixels 0..255",
+  "preprocessing_in_model": true,
+  "class_names": [
+    "Tomato Early Blight",
+    "Tomato Healthy",
+    "Tomato Late Blight"
+  ],
+  "tf_version": "2.21.0",
+  "keras_version": "3.13.2",
+  "python_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "dataset_source": "https://github.com/spMohanty/PlantVillage-Dataset",
+  "dataset_revision": "7f7ecc7e1eaca78107e3affe7cb5abd9427e139a",
+  "seed": 42,
+  "selected_phase": "fine",
+  "test_metrics": {
+    "accuracy": 0.957207202911377,
+    "loss": 0.0971803069114685
+  }
+}

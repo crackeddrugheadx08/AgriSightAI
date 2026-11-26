@@ -1,0 +1,1 @@
+print("AgriSightAI is alive")
