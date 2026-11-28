@@ -15,7 +15,7 @@ const Results = () => {
       description: 'The model predicts a healthy tomato leaf. This does not rule out other diseases or problems.',
       symptoms: ['Green, vibrant leaves', 'No spots or lesions', 'Normal leaf texture', 'Healthy growth pattern'],
       causes: ['Proper watering and drainage', 'Adequate sunlight', 'Good air circulation', 'Balanced nutrition', 'Disease-free seeds/seedlings'],
-      treatment: 'No treatment needed. Continue current care practices.',
+      treatment: 'Continue routine care and monitor the plant. A healthy prediction does not rule out disease or other problems.',
       prevention: [
         'Water at the base of plants, avoiding wet leaves',
         'Provide 6-8 hours of direct sunlight daily',
@@ -220,7 +220,7 @@ const Results = () => {
             {/* Confidence Meter */}
             <div className="confidence-section">
               <div className="confidence-header">
-                <span className="confidence-label">Confidence Score</span>
+                <span className="confidence-label">Model confidence</span>
                 <span className="confidence-value">{scan.demo_mode ? 'Not available' : `${confidence.toFixed(2)}%`}</span>
               </div>
               <div className="confidence-bar-container">
@@ -236,7 +236,7 @@ const Results = () => {
               </div>
               <div className="confidence-indicator">
                 <span className={confidence >= 90 ? 'high' : confidence >= 70 ? 'medium' : 'low'}>
-                  {confidence >= 90 ? 'Very High' : confidence >= 70 ? 'High' : 'Moderate'} Confidence
+                  Model score, not a guarantee of correctness. Confirm concerns before treatment.
                 </span>
               </div>
             </div>
@@ -276,7 +276,7 @@ const Results = () => {
             <div className="detail-section">
               <h3 className="detail-title">
                 <SymptomsIcon aria-hidden="true" />
-                Common Symptoms
+                {isHealthy ? 'Typical healthy appearance' : 'Common symptoms'}
               </h3>
               <ul className="detail-list">
                 {info.symptoms.map((symptom, i) => (
@@ -292,7 +292,7 @@ const Results = () => {
             <div className="detail-section">
               <h3 className="detail-title">
                 <CauseIcon aria-hidden="true" />
-                Possible Causes
+                {isHealthy ? 'General growing conditions' : 'Possible causes'}
               </h3>
               <ul className="detail-list">
                 {info.causes.map((cause, i) => (

@@ -34,3 +34,9 @@ backend/uploads/
 frontend/src-backup/
 frontend/vite.config.backup.js
 backend/main copy.py
+
+# Local frontend backups
+frontend/src-backup-*/
+
+# Local frontend backups
+frontend/src-backup-*/

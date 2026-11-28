@@ -112,8 +112,8 @@ const Detection = () => {
   return (
     <div className="detection-page">
       <div className="page-header">
-        <h1 className="page-title">Crop Disease Detection</h1>
-        <p className="page-subtitle">Upload a tomato leaf image to detect diseases using AI</p>
+        <h1 className="page-title">Analyze a tomato leaf</h1>
+        <p className="page-subtitle">Choose a clear photo. Review a prediction across three trained categories.</p>
       </div>
 
       {error && (
@@ -266,7 +266,7 @@ const Detection = () => {
 
             {/* Supported diseases info */}
             <div className="supported-diseases">
-              <h3 className="guidelines-title">Detectable Conditions</h3>
+              <h3 className="guidelines-title">Model categories</h3>
               <div className="disease-tags">
                 <span className="disease-tag healthy">
                   <LeafCheckIcon aria-hidden="true" /> Healthy

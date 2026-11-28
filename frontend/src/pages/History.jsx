@@ -160,7 +160,7 @@ const History = () => {
                     <div className="history-card-header">
                       <h3 className="history-card-title">{scan.disease_name}</h3>
                       <span className={`confidence-tag ${confidenceClass}`}>
-                        {scan.demo_mode ? 'No AI result' : `${scan.confidence.toFixed(2)}%`}
+                        {scan.demo_mode ? 'No AI result' : `Model score: ${scan.confidence.toFixed(2)}%`}
                       </span>
                     </div>
 
