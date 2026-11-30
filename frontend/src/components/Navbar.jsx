@@ -1,13 +1,16 @@
 import React from 'react'
 import { Link, useLocation } from 'react-router-dom'
+import { useLanguage } from '../context/LanguageContext'
 
 const Navbar = () => {
   const location = useLocation()
+  const { t, language, setLanguage, availableLanguages } = useLanguage()
 
   const navItems = [
-    { path: '/', label: 'Dashboard', icon: HomeIcon },
-    { path: '/detection', label: 'Detect Disease', icon: SearchIcon },
-    { path: '/history', label: 'Scan History', icon: HistoryIcon }
+    { path: '/', label: t('nav.dashboard'), icon: HomeIcon },
+    { path: '/detection', label: t('nav.detection'), icon: SearchIcon },
+    { path: '/history', label: t('nav.history'), icon: HistoryIcon },
+    { path: '/my-plants', label: t('nav.myPlants'), icon: PlantIcon }
   ]
 
   return (
@@ -32,6 +35,21 @@ const Navbar = () => {
             </li>
           ))}
         </ul>
+        {/* Language Selector */}
+        <div className="language-selector" role="group" aria-label={t('nav.language')}>
+          <select
+            value={language}
+            onChange={(e) => setLanguage(e.target.value)}
+            className="language-select"
+            aria-label={t('nav.selectLanguage')}
+          >
+            {availableLanguages.map(lang => (
+              <option key={lang.code} value={lang.code}>
+                {lang.nativeName}
+              </option>
+            ))}
+          </select>
+        </div>
       </div>
     </nav>
   )
@@ -63,6 +81,16 @@ const HistoryIcon = (props) => (
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
     <circle cx="12" cy="12" r="10" />
     <polyline points="12 6 12 12 16 14" />
+  </svg>
+)
+
+const PlantIcon = (props) => (
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
+    <path d="M12 22c-4.97 0-9-3.53-9-8s4.03-8 9-8 9 3.53 9 8-4.03 8-9 8z" />
+    <path d="M12 14v-6" />
+    <path d="M9 11h6" />
+    <path d="M12 6V4" />
+    <path d="M12 18v2" />
   </svg>
 )
 

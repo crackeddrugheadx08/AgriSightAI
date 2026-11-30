@@ -1,0 +1,1319 @@
+{
+  "en": {
+    "nav": {
+      "dashboard": "Dashboard",
+      "detection": "Detection",
+      "history": "History",
+      "myPlants": "My Plants",
+      "language": "Language",
+      "selectLanguage": "Select Language"
+    },
+    "footer": {
+      "empoweringFarmers": "Empowering farmers with AI-driven crop health insights",
+      "builtWith": "Built with React, TensorFlow & FastAPI"
+    },
+    "dashboard": {
+      "eyebrow": "YOUR CROP COMPANION",
+      "status": {
+        "checking": "Checking connection",
+        "ready": "Model connected",
+        "demo": "Model unavailable · demo mode",
+        "offline": "Offline · open the AgriSightAI launcher"
+      },
+      "tag": "TOMATO LEAF ANALYSIS",
+      "title": "A closer look.<br /><em>A healthier start.</em>",
+      "description": "Turn a leaf photo into a useful first check. Explore model predictions for healthy tomato leaves, early blight and late blight.",
+      "actions": {
+        "analyze": "Analyze a leaf",
+        "history": "View scan history"
+      },
+      "formats": "JPG / PNG · One clear leaf per photo",
+      "artLabel": "A LITTLE DETAIL. A BIG DIFFERENCE.",
+      "artCaption": {
+        "main": "Observe. Understand. Explore.",
+        "sub": "01 / LEAF STUDY"
+      },
+      "workflow": {
+        "eyebrow": "FROM PHOTO TO INSIGHT",
+        "title": "Three simple steps.",
+        "subtitle": "A clear photo makes a better starting point.",
+        "steps": [
+          {
+            "number": "01",
+            "title": "Choose your leaf",
+            "detail": "Photograph one tomato leaf in natural light. Keep it in focus and fill the frame."
+          },
+          {
+            "number": "02",
+            "title": "Run the analysis",
+            "detail": "Upload your photo to compare it with the three categories the model has learned."
+          },
+          {
+            "number": "03",
+            "title": "Explore the result",
+            "detail": "Review the prediction, model confidence and information. Revisit saved scans anytime."
+          }
+        ]
+      },
+      "scope": {
+        "eyebrow": "CURRENT MODEL SCOPE",
+        "title": "One crop. Three categories.",
+        "pills": [
+          "Healthy",
+          "Early blight",
+          "Late blight"
+        ]
+      },
+      "note": "<strong>A first check, not a confirmed diagnosis.</strong> This student project can make mistakes, including high-confidence ones. Other diseases are outside its three categories. Confirm concerns with an agricultural expert before treatment.",
+      "checkingConnection": "Checking connection",
+      "modelConnected": "Model connected",
+      "modelUnavailableDemo": "Model unavailable · demo mode",
+      "offline": "Offline · open the AgriSightAI launcher",
+      "yourCropCompanion": "YOUR CROP COMPANION",
+      "tomatoLeafAnalysis": "TOMATO LEAF ANALYSIS",
+      "turnLeafPhoto": "Turn a leaf photo into a useful first check. Explore model predictions for healthy tomato leaves, early blight and late blight.",
+      "analyzeLeaf": "Analyze a leaf",
+      "viewScanHistory": "View scan history",
+      "jpgPng": "JPG / PNG · One clear leaf per photo",
+      "littleDetailBigDifference": "A LITTLE DETAIL. A BIG DIFFERENCE.",
+      "observeUnderstandExplore": "Observe. Understand. Explore.",
+      "leafStudy": "01 / LEAF STUDY",
+      "fromPhotoToInsight": "FROM PHOTO TO INSIGHT",
+      "threeSimpleSteps": "Three simple steps.",
+      "clearPhotoBetter": "A clear photo makes a better starting point.",
+      "currentModelScope": "CURRENT MODEL SCOPE",
+      "oneCropThreeCategories": "One crop. Three categories.",
+      "step1": {
+        "number": "01",
+        "title": "Choose your leaf",
+        "detail": "Photograph one tomato leaf in natural light. Keep it in focus and fill the frame."
+      },
+      "step2": {
+        "number": "02",
+        "title": "Run the analysis",
+        "detail": "Upload your photo to compare it with the three categories the model has learned."
+      },
+      "step3": {
+        "number": "03",
+        "title": "Explore the result",
+        "detail": "Review the prediction, model confidence and information. Revisit saved scans anytime."
+      },
+      "closerLook": "A closer look.",
+      "healthierStart": "A healthier start.",
+      "firstCheckNotDiagnosis": "A first check, not a confirmed diagnosis.",
+      "studentProjectCanMistake": "This student project can make mistakes, including high-confidence ones. Other diseases are outside its three categories. Confirm concerns with an agricultural expert before treatment."
+    },
+    "detection": {
+      "title": "Analyze a tomato leaf",
+      "subtitle": "Choose a clear photo. Review a prediction across three trained categories.",
+      "upload": {
+        "title": "Upload Leaf Image",
+        "dropZone": {
+          "text": "Drag & drop a tomato leaf image here, or click to browse",
+          "hint": "Supports JPG, JPEG, PNG (max 10MB)"
+        },
+        "remove": "Remove",
+        "fileInfo": {
+          "name": "File name",
+          "size": "File size"
+        },
+        "analyzeBtn": "Analyze Crop",
+        "analyzing": "Analyzing...",
+        "demoNotice": "Analysis requires the trained model to be loaded in the backend.",
+        "validation": {
+          "invalidType": "Please select a JPG, JPEG, or PNG image file.",
+          "maxSize": "File size must be less than 10MB.",
+          "noFile": "Please select an image first."
+        }
+      },
+      "preview": {
+        "title": "Image Preview & Guidelines",
+        "previewCaption": "Selected image ready for analysis",
+        "guidelines": {
+          "title": "Tips for Best Results",
+          "items": [
+            "Use a clear, well-lit photo of a single tomato leaf",
+            "Place leaf on a plain background (white paper works well)",
+            "Capture the entire leaf including edges",
+            "Avoid shadows, glare, or blurry images",
+            "Hold camera parallel to the leaf surface"
+          ]
+        },
+        "categories": {
+          "title": "Model categories",
+          "tags": {
+            "healthy": "Healthy",
+            "earlyBlight": "Early Blight",
+            "lateBlight": "Late Blight"
+          }
+        }
+      },
+      "invalidFileType": "Please select a JPG, JPEG, or PNG image file.",
+      "fileSizeLimit": "File size must be less than 10MB.",
+      "selectImageFirst": "Please select an image first.",
+      "analyzeTomatoLeaf": "Analyze a tomato leaf",
+      "chooseClearPhoto": "Choose a clear photo. Review a prediction across three trained categories.",
+      "uploadLeafImage": "Upload Leaf Image",
+      "dragDropOrClick": "Drag & drop a tomato leaf image here, or click to browse",
+      "supportsJpgPng": "Supports JPG, JPEG, PNG (max 10MB)",
+      "remove": "Remove",
+      "analyzing": "Analyzing...",
+      "analyzeCrop": "Analyze Crop",
+      "demoNotice": "Analysis requires the trained model to be loaded in the backend.",
+      "imagePreviewGuidelines": "Image Preview & Guidelines",
+      "selectedImageReady": "Selected image ready for analysis",
+      "tipsForBestResults": "Tips for Best Results",
+      "modelCategories": "Model categories",
+      "tipClearWellLit": "Use a clear, well-lit photo of a single tomato leaf",
+      "tipPlainBackground": "Place leaf on a plain background (white paper works well)",
+      "tipCaptureEntireLeaf": "Capture the entire leaf including edges",
+      "tipAvoidShadowsGlare": "Avoid shadows, glare, or blurry images",
+      "tipHoldCameraParallel": "Hold camera parallel to the leaf surface",
+      "demoModeError": "The trained model is unavailable. No prediction was made.",
+      "noScanIdError": "The server did not return a scan identifier.",
+      "analysisError": "Analysis failed. Please try again.",
+      "dropZoneLabel": "Upload a tomato leaf image",
+      "chooseImageFile": "Choose an image file",
+      "selectedTomatoLeaf": "Selected tomato leaf",
+      "removeImage": "Remove image",
+      "tomatoLeafPreview": "Tomato leaf preview"
+    },
+    "results": {
+      "title": "Analysis Results",
+      "scannedOn": "Scanned on",
+      "demoMode": "Demo Mode: No AI diagnosis was made for this record.",
+      "actions": {
+        "newScan": "New Scan",
+        "history": "History",
+        "print": "Print Report",
+        "scanAnother": "Scan Another"
+      },
+      "audio": {
+        "listen": "Listen to Result",
+        "listenDetails": "Listen to details",
+        "stop": "Stop Audio",
+        "unavailable": "Audio unavailable in this language"
+      },
+      "resultCard": {
+        "title": "Detection Result",
+        "imageAlt": "Tomato leaf - {disease}",
+        "badge": {
+          "demo": "Demo record",
+          "healthy": "Predicted Healthy",
+          "disease": "Predicted Disease"
+        },
+        "confidence": {
+          "label": "Model confidence",
+          "notAvailable": "Not available",
+          "value": "{confidence}%",
+          "indicator": "Model score, not a guarantee of correctness. Confirm concerns before treatment."
+        }
+      },
+      "details": {
+        "titleHealthy": "Plant Health Assessment",
+        "titleDisease": "Disease Information",
+        "description": "Description",
+        "symptoms": {
+          "healthy": "Typical healthy appearance",
+          "disease": "Common symptoms"
+        },
+        "causes": {
+          "healthy": "General growing conditions",
+          "disease": "Possible causes"
+        },
+        "treatment": {
+          "healthy": "Crop Maintenance",
+          "disease": "Recommended Treatment"
+        },
+        "prevention": "Prevention Tips"
+      },
+      "disclaimer": "<strong>Important Disclaimer:</strong> This AI tool provides preliminary analysis only. For accurate diagnosis and treatment planning, consult with a local agricultural extension officer, plant pathologist, or certified crop advisor. Disease management should follow integrated pest management (IPM) principles and local regulations.",
+      "error": {
+        "notFound": "Scan Not Found",
+        "message": "The scan could not be loaded."
+      },
+      "loading": "Loading results...",
+      "unknownDescription": "No verified disease analysis is available for this record.",
+      "unknownTreatment": "No treatment recommendation is available."
+    },
+    "history": {
+      "title": "Scan History",
+      "subtitle": "Review past analyses. Click a card to see full details.",
+      "empty": {
+        "title": "No scans yet",
+        "description": "Upload a tomato leaf image to see your first analysis here.",
+        "action": "Analyze your first leaf",
+        "startDetection": "Analyze your first leaf"
+      },
+      "card": {
+        "date": "Date",
+        "confidence": {
+          "high": "High",
+          "medium": "Medium",
+          "low": "Low",
+          "demo": "Not available",
+          "value": "Model score: {confidence}%"
+        },
+        "actions": {
+          "view": "View Details",
+          "delete": "Delete",
+          "viewDetails": "View Details"
+        },
+        "imageAlt": "Tomato leaf - {disease}",
+        "badge": {
+          "demo": "Demo record",
+          "healthy": "Predicted Healthy",
+          "disease": "Predicted Disease"
+        }
+      },
+      "deleteModal": {
+        "title": "Delete Scan",
+        "message": "Are you sure you want to delete this scan? This action cannot be undone.",
+        "cancel": "Cancel",
+        "confirm": "Delete"
+      },
+      "loading": "Loading history...",
+      "retry": "Retry",
+      "actions": {
+        "newScan": "New Scan"
+      },
+      "modal": {
+        "deleteTitle": "Delete Scan",
+        "confirmMessage": "Are you sure you want to delete this scan? This action cannot be undone.",
+        "cancel": "Cancel",
+        "confirmDelete": "Delete",
+        "removesImage": "This also removes the saved image."
+      },
+      "error": "Could not load history: {error}",
+      "scansCount": "{count} scans in your history"
+    },
+    "myPlants": {
+      "title": "My Plants",
+      "subtitle": "Track your tomato plants and their scan history",
+      "emptyTitle": "No plants yet",
+      "emptyDescription": "Create your first plant to start tracking scans",
+      "createButton": "Add Plant",
+      "modal": {
+        "title": "Add New Plant",
+        "nameLabel": "Plant Nickname",
+        "namePlaceholder": "e.g., Cherry Tomato #1",
+        "locationLabel": "Location (optional)",
+        "locationPlaceholder": "e.g., Backyard garden, Pot on balcony",
+        "cancel": "Cancel",
+        "create": "Create"
+      },
+      "plantCard": {
+        "scansCount": "Scans: {count}",
+        "viewTimeline": "View Timeline"
+      }
+    },
+    "plantDetail": {
+      "title": "Plant Timeline",
+      "backToPlants": "Back to My Plants",
+      "timelineTitle": "Scan History",
+      "noScans": "No scans assigned to this plant yet"
+    },
+    "diseaseNames": {
+      "Tomato Healthy": "Tomato Healthy",
+      "Tomato Early Blight": "Tomato Early Blight",
+      "Tomato Late Blight": "Tomato Late Blight"
+    },
+    "common": {
+      "loading": "Loading...",
+      "error": "Error",
+      "retry": "Retry",
+      "save": "Save",
+      "cancel": "Cancel",
+      "confirm": "Confirm",
+      "delete": "Delete",
+      "edit": "Edit",
+      "view": "View",
+      "close": "Close",
+      "back": "Back",
+      "next": "Next",
+      "previous": "Previous",
+      "submit": "Submit"
+    },
+    "diseaseDetails": {
+      "healthy": {
+        "description": "The model predicts a healthy tomato leaf. This does not rule out other diseases or problems.",
+        "symptoms": [
+          "Green, vibrant leaves",
+          "No spots or lesions",
+          "Normal leaf texture",
+          "Healthy growth pattern"
+        ],
+        "causes": [
+          "Proper watering and drainage",
+          "Adequate sunlight",
+          "Good air circulation",
+          "Balanced nutrition",
+          "Disease-free seeds/seedlings"
+        ],
+        "treatment": "Continue routine care and monitor the plant. A healthy prediction does not rule out disease or other problems.",
+        "prevention": [
+          "Water at the base of plants, avoiding wet leaves",
+          "Provide 6-8 hours of direct sunlight daily",
+          "Space plants properly for air circulation",
+          "Use mulch to prevent soil splash",
+          "Rotate crops yearly",
+          "Remove plant debris after harvest",
+          "Monitor regularly for early signs of disease"
+        ]
+      },
+      "earlyBlight": {
+        "description": "Early blight is a common fungal disease caused by Alternaria solani. It typically affects older leaves first, creating distinctive concentric ring patterns.",
+        "symptoms": [
+          "Dark brown spots with concentric rings (target-like appearance)",
+          "Yellowing around spots",
+          "Leaves may turn yellow and drop",
+          "Spots may appear on stems and fruit",
+          "Usually starts on lower/older leaves"
+        ],
+        "causes": [
+          "Warm, humid weather (75-85°F / 24-29°C)",
+          "Extended leaf wetness from rain or irrigation",
+          "Poor air circulation",
+          "Overhead watering",
+          "Infected plant debris in soil",
+          "Contaminated seeds or transplants"
+        ],
+        "treatment": [
+          "Remove and destroy infected leaves immediately",
+          "Apply copper-based fungicide or chlorothalonil",
+          "Use neem oil as organic alternative",
+          "Improve air circulation around plants",
+          "Water at soil level, not on leaves",
+          "Apply mulch to prevent soil splash"
+        ],
+        "prevention": [
+          "Rotate crops (avoid planting tomatoes in same spot for 3+ years)",
+          "Use disease-resistant tomato varieties",
+          "Space plants 24-36 inches apart",
+          "Stake or cage plants to improve airflow",
+          "Water early in the day so leaves dry quickly",
+          "Remove plant debris at end of season",
+          "Avoid working with wet plants"
+        ]
+      },
+      "lateBlight": {
+        "description": "Late blight is a devastating disease caused by Phytophthora infestans (a water mold). It spreads rapidly in cool, wet conditions and can destroy entire crops within days.",
+        "symptoms": [
+          "Large, dark brown/black lesions on leaves",
+          "White fuzzy growth on underside of leaves (in humid conditions)",
+          "Rapid leaf death and plant collapse",
+          "Dark, firm lesions on fruit",
+          "Stems develop dark brown lesions",
+          "Entire plant can die within 7-10 days"
+        ],
+        "causes": [
+          "Cool, wet weather (60-70°F / 15-21°C with high humidity)",
+          "Rain, fog, or heavy dew",
+          "Infected potato/tomato plants nearby",
+          "Contaminated seeds or transplants",
+          "Volunteer potato plants",
+          "Wind-borne spores traveling long distances"
+        ],
+        "treatment": [
+          "IMMEDIATELY remove and destroy severely infected plants",
+          "Apply fungicides with chlorothalonil, mancozeb, or copper",
+          "Organic: copper-based fungicides (limited effectiveness)",
+          "Do not compost infected plants - bag and dispose",
+          "Disinfect tools after handling infected plants"
+        ],
+        "prevention": [
+          "Plant resistant varieties (e.g., \"Defiant\", \"Mountain Magic\", \"Plum Regal\")",
+          "Avoid overhead irrigation completely",
+          "Ensure excellent air circulation",
+          "Remove volunteer potato/tomato plants",
+          "Monitor weather - act fast during cool, wet periods",
+          "Apply preventive fungicides before symptoms appear",
+          "Do not save seeds from infected plants"
+        ]
+      }
+    },
+    "diseases": {
+      "healthy": "Healthy",
+      "earlyBlight": "Early Blight",
+      "lateBlight": "Late Blight"
+    }
+  },
+  "hi": {
+    "nav": {
+      "dashboard": "डैशबोर्ड",
+      "detection": "रोग पहचान",
+      "history": "इतिहास",
+      "myPlants": "मेरे पौधे",
+      "language": "भाषा",
+      "selectLanguage": "भाषा चुनें"
+    },
+    "footer": {
+      "empoweringFarmers": "AI-संचालित फसल स्वास्थ्य अंतर्दृष्टि के साथ किसानों को सशक्त बनाना",
+      "builtWith": "React, TensorFlow और FastAPI के साथ निर्मित"
+    },
+    "dashboard": {
+      "eyebrow": "आपकी फसल साथी",
+      "status": {
+        "checking": "कनेक्शन जांच रहे हैं",
+        "ready": "मॉडल कनेक्टेड",
+        "demo": "मॉडल अनुपलब्ध · डेमो मोड",
+        "offline": "ऑफ़लाइन · AgriSightAI लॉन्चर खोलें"
+      },
+      "tag": "टमाटर पत्ती विश्लेषण",
+      "title": "करीब से देखें.<br /><em>एक स्वस्थ शुरुआत।</em>",
+      "description": "एक पत्ती की फोटो को उपयोगी पहले जांच में बदलें। स्वस्थ टमाटर पत्तियों, अर्ली ब्लाइट और लेट ब्लाइट के लिए मॉडल भविष्यवाणियों का अन्वेषण करें।",
+      "actions": {
+        "analyze": "पत्ती का विश्लेषण करें",
+        "history": "स्कैन इतिहास देखें"
+      },
+      "formats": "JPG / PNG · प्रति फोटो एक स्पष्ट पत्ती",
+      "artLabel": "एक छोटा विवरण। एक बड़ा अंतर।",
+      "artCaption": {
+        "main": "निरीक्षण करें। समझें। अन्वेषण करें।",
+        "sub": "01 / पत्ती अध्ययन"
+      },
+      "workflow": {
+        "eyebrow": "फोटो से अंतर्दृष्टि तक",
+        "title": "तीन सरल चरण।",
+        "subtitle": "एक स्पष्ट फोटो बेहतर शुरुआत बनाता है।",
+        "steps": [
+          {
+            "number": "01",
+            "title": "अपनी पत्ती चुनें",
+            "detail": "प्राकृतिक रोशनी में एक टमाटर की पत्ती की फोटो लें। इसे फोकस में रखें और फ्रेम भरें।"
+          },
+          {
+            "number": "02",
+            "title": "विश्लेषण चलाएं",
+            "detail": "अपनी फोटो अपलोड करें और उन तीन श्रेणियों से तुलना करें जो मॉडल ने सीखी हैं।"
+          },
+          {
+            "number": "03",
+            "title": "परिणाम का अन्वेषण करें",
+            "detail": "भविष्यवाणी, मॉडल आत्मविश्वास और जानकारी की समीक्षा करें। सहेजे गए स्कैन को कभी भी दोबारा देखें।"
+          }
+        ]
+      },
+      "scope": {
+        "eyebrow": "वर्तमान मॉडल दायरा",
+        "title": "एक फसल। तीन श्रेणियाँ।",
+        "pills": [
+          "स्वस्थ",
+          "अर्ली ब्लाइट",
+          "लेट ब्लाइट"
+        ]
+      },
+      "note": "<strong>पहली जांच, पुष्ट निदान नहीं।</strong> यह छात्र परियोजना गलतियां कर सकती है, उच्च-आत्मविश्वास वाली भी। अन्य रोग इसकी तीन श्रेणियों के बाहर हैं। उपचार से पहले कृषि विशेषज्ञ से पुष्टि करें।",
+      "checkingConnection": "कनेक्शन जांच रहे हैं",
+      "modelConnected": "मॉडल कनेक्टेड",
+      "modelUnavailableDemo": "मॉडल अनुपलब्ध · डेमो मोड",
+      "offline": "ऑफ़लाइन · AgriSightAI लॉन्चर खोलें",
+      "yourCropCompanion": "आपकी फसल साथी",
+      "tomatoLeafAnalysis": "टमाटर पत्ती विश्लेषण",
+      "turnLeafPhoto": "एक पत्ती की फोटो को उपयोगी पहले जांच में बदलें। स्वस्थ टमाटर पत्तियों, अर्ली ब्लाइट और लेट ब्लाइट के लिए मॉडल भविष्यवाणियों का अन्वेषण करें।",
+      "analyzeLeaf": "पत्ती का विश्लेषण करें",
+      "viewScanHistory": "स्कैन इतिहास देखें",
+      "jpgPng": "JPG / PNG · प्रति फोटो एक स्पष्ट पत्ती",
+      "littleDetailBigDifference": "एक छोटा विवरण। एक बड़ा अंतर।",
+      "observeUnderstandExplore": "निरीक्षण करें। समझें। अन्वेषण करें।",
+      "leafStudy": "01 / पत्ती अध्ययन",
+      "fromPhotoToInsight": "फोटो से अंतर्दृष्टि तक",
+      "threeSimpleSteps": "तीन सरल चरण।",
+      "clearPhotoBetter": "एक स्पष्ट फोटो बेहतर शुरुआत बनाता है।",
+      "currentModelScope": "वर्तमान मॉडल दायरा",
+      "oneCropThreeCategories": "एक फसल। तीन श्रेणियाँ।",
+      "step1": {
+        "number": "01",
+        "title": "अपनी पत्ती चुनें",
+        "detail": "प्राकृतिक रोशनी में एक टमाटर की पत्ती की फोटो लें। इसे फोकस में रखें और फ्रेम भरें।"
+      },
+      "step2": {
+        "number": "02",
+        "title": "विश्लेषण चलाएं",
+        "detail": "अपनी फोटो अपलोड करें और उन तीन श्रेणियों से तुलना करें जो मॉडल ने सीखी हैं।"
+      },
+      "step3": {
+        "number": "03",
+        "title": "परिणाम का अन्वेषण करें",
+        "detail": "भविष्यवाणी, मॉडल आत्मविश्वास और जानकारी की समीक्षा करें। सहेजे गए स्कैन को कभी भी दोबारा देखें।"
+      },
+      "closerLook": "करीब से देखें.",
+      "healthierStart": "एक स्वस्थ शुरुआत।",
+      "firstCheckNotDiagnosis": "पहली जांच, पुष्ट निदान नहीं।",
+      "studentProjectCanMistake": "यह छात्र परियोजना गलतियां कर सकती है, उच्च-आत्मविश्वास वाली भी। अन्य रोग इसकी तीन श्रेणियों के बाहर हैं। उपचार से पहले कृषि विशेषज्ञ से पुष्टि करें।"
+    },
+    "detection": {
+      "title": "टमाटर की पत्ती का विश्लेषण करें",
+      "subtitle": "एक स्पष्ट फोटो चुनें। तीन प्रशिक्षित श्रेणियों में एक भविष्यवाणी की समीक्षा करें।",
+      "upload": {
+        "title": "पत्ती की छवि अपलोड करें",
+        "dropZone": {
+          "text": "यहां टमाटर की पत्ती की छवि खींचें और छोड़ें, या ब्राउज़ करने के लिए क्लिक करें",
+          "hint": "JPG, JPEG, PNG समर्थित (अधिकतम 10MB)"
+        },
+        "remove": "हटाएं",
+        "fileInfo": {
+          "name": "फ़ाइल नाम",
+          "size": "फ़ाइल आकार"
+        },
+        "analyzeBtn": "फसल का विश्लेषण करें",
+        "analyzing": "विश्लेषण हो रहा है...",
+        "demoNotice": "विश्लेषण के लिए बैकएंड में प्रशिक्षित मॉडल लोड होना आवश्यक है।",
+        "validation": {
+          "invalidType": "कृपया JPG, JPEG, या PNG छवि फ़ाइल चुनें।",
+          "maxSize": "फ़ाइल आकार 10MB से कम होना चाहिए।",
+          "noFile": "कृपया पहले एक छवि चुनें।"
+        }
+      },
+      "preview": {
+        "title": "छवि पूर्वावलोकन और दिशानिर्देश",
+        "previewCaption": "विश्लेषण के लिए चुनी गई छवि",
+        "guidelines": {
+          "title": "सर्वोत्तम परिणामों के लिए सुझाव",
+          "items": [
+            "एक टमाटर पत्ती की स्पष्ट, अच्छी रोशनी वाली फोटो का उपयोग करें",
+            "पत्ती को सादे बैकग्राउंड पर रखें (सफेद कागज अच्छा काम करता है)",
+            "किनारों सहित पूरी पत्ती को कैप्चर करें",
+            "छाया, चमक, या धुंधली छवियों से बचें",
+            "कैमरे को पत्ती की सतह के समानांतर रखें"
+          ]
+        },
+        "categories": {
+          "title": "मॉडल श्रेणियाँ",
+          "tags": {
+            "healthy": "स्वस्थ",
+            "earlyBlight": "अर्ली ब्लाइट",
+            "lateBlight": "लेट ब्लाइट"
+          }
+        }
+      },
+      "invalidFileType": "कृपया JPG, JPEG, या PNG छवि फ़ाइल चुनें।",
+      "fileSizeLimit": "फ़ाइल आकार 10MB से कम होना चाहिए।",
+      "selectImageFirst": "कृपया पहले एक छवि चुनें।",
+      "analyzeTomatoLeaf": "टमाटर की पत्ती का विश्लेषण करें",
+      "chooseClearPhoto": "एक स्पष्ट फोटो चुनें। तीन प्रशिक्षित श्रेणियों में एक भविष्यवाणी की समीक्षा करें।",
+      "uploadLeafImage": "पत्ती की छवि अपलोड करें",
+      "dragDropOrClick": "यहां टमाटर की पत्ती की छवि खींचें और छोड़ें, या ब्राउज़ करने के लिए क्लिक करें",
+      "supportsJpgPng": "JPG, JPEG, PNG समर्थित (अधिकतम 10MB)",
+      "remove": "हटाएं",
+      "analyzing": "विश्लेषण हो रहा है...",
+      "analyzeCrop": "फसल का विश्लेषण करें",
+      "demoNotice": "विश्लेषण के लिए बैकएंड में प्रशिक्षित मॉडल लोड होना आवश्यक है।",
+      "imagePreviewGuidelines": "छवि पूर्वावलोकन और दिशानिर्देश",
+      "selectedImageReady": "विश्लेषण के लिए चुनी गई छवि",
+      "tipsForBestResults": "सर्वोत्तम परिणामों के लिए सुझाव",
+      "modelCategories": "मॉडल श्रेणियाँ",
+      "tipClearWellLit": "एक टमाटर पत्ती की स्पष्ट, अच्छी रोशनी वाली फोटो का उपयोग करें",
+      "tipPlainBackground": "पत्ती को सादे बैकग्राउंड पर रखें (सफेद कागज अच्छा काम करता है)",
+      "tipCaptureEntireLeaf": "किनारों सहित पूरी पत्ती को कैप्चर करें",
+      "tipAvoidShadowsGlare": "छाया, चमक, या धुंधली छवियों से बचें",
+      "tipHoldCameraParallel": "कैमरे को पत्ती की सतह के समानांतर रखें",
+      "demoModeError": "प्रशिक्षित मॉडल उपलब्ध नहीं है। कोई अनुमान नहीं दिया गया।",
+      "noScanIdError": "सर्वर से स्कैन की पहचान संख्या नहीं मिली।",
+      "analysisError": "विश्लेषण असफल रहा। कृपया फिर प्रयास करें।",
+      "dropZoneLabel": "टमाटर के पत्ते की छवि अपलोड करें",
+      "chooseImageFile": "छवि फ़ाइल चुनें",
+      "selectedTomatoLeaf": "चुना गया टमाटर का पत्ता",
+      "removeImage": "छवि हटाएँ",
+      "tomatoLeafPreview": "टमाटर के पत्ते का पूर्वावलोकन"
+    },
+    "results": {
+      "title": "विश्लेषण परिणाम",
+      "scannedOn": "स्कैन की तारीख",
+      "demoMode": "डेमो मोड: इस रिकॉर्ड के लिए कोई AI निदान नहीं किया गया था।",
+      "actions": {
+        "newScan": "नया स्कैन",
+        "history": "इतिहास",
+        "print": "रिपोर्ट प्रिंट करें",
+        "scanAnother": "दूसरा स्कैन करें"
+      },
+      "audio": {
+        "listen": "परिणाम सुनें",
+        "listenDetails": "विवरण सुनें",
+        "stop": "ऑडियो रोकें",
+        "unavailable": "इस भाषा में ऑडियो उपलब्ध नहीं"
+      },
+      "resultCard": {
+        "title": "पहचान परिणाम",
+        "imageAlt": "टमाटर पत्ती - {disease}",
+        "badge": {
+          "demo": "डेमो रिकॉर्ड",
+          "healthy": "अनुमान: स्वस्थ",
+          "disease": "अनुमान: रोग"
+        },
+        "confidence": {
+          "label": "मॉडल का विश्वास स्तर",
+          "notAvailable": "उपलब्ध नहीं",
+          "value": "{confidence}%",
+          "indicator": "मॉडल स्कोर, सटीकता की गारंटी नहीं। उपचार से पहले पुष्टि करें।"
+        }
+      },
+      "details": {
+        "titleHealthy": "पौधा स्वास्थ्य मूल्यांकन",
+        "titleDisease": "रोग जानकारी",
+        "description": "विवरण",
+        "symptoms": {
+          "healthy": "सामान्य स्वस्थ दिखावट",
+          "disease": "सामान्य लक्षण"
+        },
+        "causes": {
+          "healthy": "सामान्य उगाने की स्थितियाँ",
+          "disease": "संभावित कारण"
+        },
+        "treatment": {
+          "healthy": "फसल रखरखाव",
+          "disease": "अनुशंसित उपचार"
+        },
+        "prevention": "रोकथाम के सुझाव"
+      },
+      "disclaimer": "<strong>महत्वपूर्ण अस्वीकरण:</strong> यह AI उपकरण केवल प्रारंभिक विश्लेषण प्रदान करता है। सटीक निदान और उपचार योजना के लिए, स्थानीय कृषि विस्तार अधिकारी, पादप रोग विज्ञानी, या प्रमाणित फसल सलाहकार से परामर्श करें। रोग प्रबंधन को एकीकृत कीट प्रबंधन (IPM) सिद्धांतों और स्थानीय नियमों का पालन करना चाहिए।",
+      "error": {
+        "notFound": "स्कैन नहीं मिला",
+        "message": "स्कैन लोड नहीं हो सका।"
+      },
+      "loading": "परिणाम लोड हो रहे हैं...",
+      "unknownDescription": "इस रिकॉर्ड के लिए कोई सत्यापित रोग विश्लेषण उपलब्ध नहीं है।",
+      "unknownTreatment": "उपचार की कोई सिफारिश उपलब्ध नहीं है।"
+    },
+    "history": {
+      "title": "स्कैन इतिहास",
+      "subtitle": "पिछले विश्लेषणों की समीक्षा करें। पूर्ण विवरण के लिए कार्ड पर क्लिक करें।",
+      "empty": {
+        "title": "अभी तक कोई स्कैन नहीं",
+        "description": "अपना पहला विश्लेषण यहाँ देखने के लिए एक टमाटर पत्ती की छवि अपलोड करें।",
+        "action": "अपनी पहली पत्ती का विश्लेषण करें",
+        "startDetection": "अपनी पहली पत्ती का विश्लेषण करें"
+      },
+      "card": {
+        "date": "तारीख",
+        "confidence": {
+          "high": "उच्च",
+          "medium": "मध्यम",
+          "low": "कम",
+          "demo": "उपलब्ध नहीं",
+          "value": "मॉडल स्कोर: {confidence}%"
+        },
+        "actions": {
+          "view": "विवरण देखें",
+          "delete": "हटाएं",
+          "viewDetails": "विवरण देखें"
+        },
+        "imageAlt": "टमाटर पत्ती - {disease}",
+        "badge": {
+          "demo": "डेमो रिकॉर्ड",
+          "healthy": "स्वस्थ भविष्यवाणी",
+          "disease": "रोग भविष्यवाणी"
+        }
+      },
+      "deleteModal": {
+        "title": "स्कैन हटाएं",
+        "message": "क्या आप वाकई इस स्कैन को हटाना चाहते हैं? यह कार्रवाई पूर्ववत नहीं की जा सकती।",
+        "cancel": "रद्द करें",
+        "confirm": "हटाएं"
+      },
+      "loading": "इतिहास लोड हो रहा है...",
+      "retry": "पुनः प्रयास करें",
+      "actions": {
+        "newScan": "नया स्कैन"
+      },
+      "modal": {
+        "deleteTitle": "स्कैन हटाएं",
+        "confirmMessage": "क्या आप वाकई इस स्कैन को हटाना चाहते हैं? यह कार्रवाई पूर्ववत नहीं की जा सकती।",
+        "cancel": "रद्द करें",
+        "confirmDelete": "हटाएं",
+        "removesImage": "इससे सहेजी गई छवि भी हट जाएगी।"
+      },
+      "error": "इतिहास लोड नहीं हो सका: {error}",
+      "scansCount": "आपके इतिहास में {count} स्कैन"
+    },
+    "myPlants": {
+      "title": "मेरे पौधे",
+      "subtitle": "अपने टमाटर के पौधों और उनके स्कैन इतिहास को ट्रैक करें",
+      "emptyTitle": "अभी तक कोई पौधा नहीं",
+      "emptyDescription": "स्कैन ट्रैक करना शुरू करने के लिए अपना पहला पौधा बनाएं",
+      "createButton": "पौधा जोड़ें",
+      "modal": {
+        "title": "नया पौधा जोड़ें",
+        "nameLabel": "पौधे का नाम",
+        "namePlaceholder": "उदाहरण: चेरी टमाटर #1",
+        "locationLabel": "स्थान (वैकल्पिक)",
+        "locationPlaceholder": "उदाहरण: बगीचा, बालकनी में गमला",
+        "cancel": "रद्द करें",
+        "create": "बनाएं"
+      },
+      "plantCard": {
+        "scansCount": "स्कैन: {count}",
+        "viewTimeline": "टाइमलाइन देखें"
+      }
+    },
+    "plantDetail": {
+      "title": "पौधे की टाइमलाइन",
+      "backToPlants": "मेरे पौधों पर वापस जाएं",
+      "timelineTitle": "स्कैन इतिहास",
+      "noScans": "इस पौधे को अभी तक कोई स्कैन नहीं दिया गया"
+    },
+    "diseaseNames": {
+      "Tomato Healthy": "स्वस्थ टमाटर का पत्ता",
+      "Tomato Early Blight": "टमाटर अर्ली ब्लाइट",
+      "Tomato Late Blight": "टमाटर लेट ब्लाइट"
+    },
+    "common": {
+      "loading": "लोड हो रहा है...",
+      "error": "त्रुटि",
+      "retry": "पुनः प्रयास करें",
+      "save": "सेव करें",
+      "cancel": "रद्द करें",
+      "confirm": "पुष्टि करें",
+      "delete": "हटाएं",
+      "edit": "संपादित करें",
+      "view": "देखें",
+      "close": "बंद करें",
+      "back": "वापस",
+      "next": "आगे",
+      "previous": "पिछला",
+      "submit": "जमा करें"
+    },
+    "diseaseDetails": {
+      "healthy": {
+        "description": "मॉडल के अनुसार यह टमाटर का स्वस्थ पत्ता है। इससे अन्य रोगों या समस्याओं की संभावना समाप्त नहीं होती।",
+        "symptoms": [
+          "हरे, ताज़े पत्ते",
+          "धब्बे या घाव न दिखना",
+          "पत्ते की सामान्य बनावट",
+          "स्वस्थ बढ़वार"
+        ],
+        "causes": [
+          "उचित सिंचाई और जल निकासी",
+          "पर्याप्त धूप",
+          "हवा का अच्छा संचार",
+          "संतुलित पोषण",
+          "रोगमुक्त बीज या पौध"
+        ],
+        "treatment": "नियमित देखभाल जारी रखें और पौधे पर नज़र रखें। स्वस्थ होने का अनुमान रोग या अन्य समस्याओं की संभावना को समाप्त नहीं करता।",
+        "prevention": [
+          "पत्तों को गीला करने से बचते हुए पौधे के आधार पर पानी दें",
+          "प्रतिदिन 6–8 घंटे सीधी धूप उपलब्ध कराएँ",
+          "हवा के संचार के लिए पौधों में उचित दूरी रखें",
+          "मिट्टी के छींटे रोकने के लिए मल्च का उपयोग करें",
+          "हर वर्ष फसल चक्र अपनाएँ",
+          "कटाई के बाद पौधों के अवशेष हटाएँ",
+          "रोग के शुरुआती संकेतों के लिए नियमित जाँच करें"
+        ]
+      },
+      "earlyBlight": {
+        "description": "अर्ली ब्लाइट Alternaria solani से होने वाला एक सामान्य फफूंद रोग है। यह आमतौर पर पहले पुराने पत्तों को प्रभावित करता है और गोल-गोल छल्लों वाले विशिष्ट धब्बे बनाता है।",
+        "symptoms": [
+          "गहरे भूरे धब्बे जिनमें निशाने जैसे गोल छल्ले हों",
+          "धब्बों के आसपास पीलापन",
+          "पत्ते पीले होकर गिर सकते हैं",
+          "तनों और फलों पर भी धब्बे आ सकते हैं",
+          "आमतौर पर नीचे के पुराने पत्तों से शुरुआत"
+        ],
+        "causes": [
+          "गर्म, नम मौसम (75–85°F / 24–29°C)",
+          "बारिश या सिंचाई से लंबे समय तक गीले पत्ते",
+          "हवा का कम संचार",
+          "ऊपर से पानी देना",
+          "मिट्टी में संक्रमित पौधों के अवशेष",
+          "संक्रमित बीज या रोपाई के पौधे"
+        ],
+        "treatment": [
+          "संक्रमित पत्तों को तुरंत हटाकर नष्ट करें",
+          "ताँबा-आधारित कवकनाशी या क्लोरोथालोनिल लगाएँ",
+          "जैविक विकल्प के रूप में नीम तेल का उपयोग करें",
+          "पौधों के आसपास हवा का संचार सुधारें",
+          "पत्तों के बजाय मिट्टी के स्तर पर पानी दें",
+          "मिट्टी के छींटे रोकने के लिए मल्च लगाएँ"
+        ],
+        "prevention": [
+          "फसल चक्र अपनाएँ (उसी स्थान पर कम से कम 3 वर्ष टमाटर लगाने से बचें)",
+          "रोग-प्रतिरोधी टमाटर की किस्में लगाएँ",
+          "पौधों में 24–36 इंच दूरी रखें",
+          "हवा के संचार के लिए पौधों को खूँटी या जाली का सहारा दें",
+          "सुबह पानी दें ताकि पत्ते जल्दी सूखें",
+          "मौसम के अंत में पौधों के अवशेष हटाएँ",
+          "गीले पौधों में काम करने से बचें"
+        ]
+      },
+      "lateBlight": {
+        "description": "लेट ब्लाइट Phytophthora infestans नामक जल-फफूंद से होने वाला गंभीर रोग है। यह ठंडे, गीले मौसम में तेज़ी से फैलता है और कुछ दिनों में पूरी फसल नष्ट कर सकता है।",
+        "symptoms": [
+          "पत्तों पर बड़े गहरे भूरे या काले घाव",
+          "नमी में पत्तों की निचली सतह पर सफेद रोएँदार वृद्धि",
+          "पत्तों का तेज़ी से मरना और पौधे का गिरना",
+          "फलों पर गहरे रंग के सख्त घाव",
+          "तनों पर गहरे भूरे घाव",
+          "पूरा पौधा 7–10 दिनों में मर सकता है"
+        ],
+        "causes": [
+          "ठंडा, गीला मौसम (60–70°F / 15–21°C और अधिक नमी)",
+          "बारिश, कोहरा या भारी ओस",
+          "पास में संक्रमित आलू या टमाटर के पौधे",
+          "संक्रमित बीज या रोपाई के पौधे",
+          "अपने आप उगे आलू के पौधे",
+          "हवा के साथ दूर तक जाने वाले बीजाणु"
+        ],
+        "treatment": [
+          "गंभीर रूप से संक्रमित पौधों को तुरंत हटाकर नष्ट करें",
+          "क्लोरोथालोनिल, मैंकोज़ेब या ताँबा वाले कवकनाशी लगाएँ",
+          "जैविक विकल्प: ताँबा-आधारित कवकनाशी (सीमित प्रभाव)",
+          "संक्रमित पौधों की खाद न बनाएँ; थैले में डालकर निपटाएँ",
+          "संक्रमित पौधों को छूने के बाद औज़ारों को कीटाणुरहित करें"
+        ],
+        "prevention": [
+          "प्रतिरोधी किस्में लगाएँ (जैसे Defiant, Mountain Magic, Plum Regal)",
+          "ऊपर से सिंचाई पूरी तरह बंद रखें",
+          "हवा का अच्छा संचार सुनिश्चित करें",
+          "अपने आप उगे आलू और टमाटर के पौधे हटाएँ",
+          "मौसम पर नज़र रखें; ठंडे, गीले दौर में जल्दी कदम उठाएँ",
+          "लक्षण आने से पहले निवारक कवकनाशी लगाएँ",
+          "संक्रमित पौधों से बीज न बचाएँ"
+        ]
+      }
+    },
+    "diseases": {
+      "healthy": "स्वस्थ",
+      "earlyBlight": "अर्ली ब्लाइट",
+      "lateBlight": "लेट ब्लाइट"
+    }
+  },
+  "kn": {
+    "nav": {
+      "dashboard": "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+      "detection": "ರೋಗ ಪತ್ತೆ",
+      "history": "ಇತಿಹಾಸ",
+      "myPlants": "ನನ್ನ ಸಸ್ಯಗಳು",
+      "language": "ಭಾಷೆ",
+      "selectLanguage": "ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ"
+    },
+    "footer": {
+      "empoweringFarmers": "ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆಯ ನೆರವಿನಿಂದ ಬೆಳೆ ಆರೋಗ್ಯದ ಮಾಹಿತಿ",
+      "builtWith": "React, TensorFlow ಮತ್ತು FastAPI ಬಳಸಿ ನಿರ್ಮಿಸಲಾಗಿದೆ"
+    },
+    "dashboard": {
+      "eyebrow": "ನಿಮ್ಮ ಬೆಳೆಯ ಸಂಗಾತಿ",
+      "status": {
+        "checking": "ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ",
+        "ready": "ಮಾದರಿ ಸಂಪರ್ಕಗೊಂಡಿದೆ",
+        "demo": "ಮಾದರಿ ಲಭ್ಯವಿಲ್ಲ · ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮೋಡ್",
+        "offline": "ಸಂಪರ್ಕವಿಲ್ಲ · AgriSightAI ಲಾಂಚರ್ ತೆರೆಯಿರಿ"
+      },
+      "tag": "ಟೊಮ್ಯಾಟೊ ಎಲೆ ವಿಶ್ಲೇಷಣೆ",
+      "title": "ಹತ್ತಿರದಿಂದ ನೋಡಿ.<br /><em>ಆರೋಗ್ಯಕರ ಆರಂಭ.</em>",
+      "description": "ಎಲೆಯ ಫೋಟೋ ಮೂಲಕ ಪ್ರಾಥಮಿಕ ಪರಿಶೀಲನೆ ಮಾಡಿ. ಆರೋಗ್ಯಕರ ಟೊಮ್ಯಾಟೊ ಎಲೆ, ಆರಂಭಿಕ ಅಂಗಮಾರಿ ಮತ್ತು ತಡವಾದ ಅಂಗಮಾರಿ ಕುರಿತು ಮಾದರಿಯ ಅಂದಾಜುಗಳನ್ನು ನೋಡಿ.",
+      "actions": {
+        "analyze": "ಎಲೆಯನ್ನು ವಿಶ್ಲೇಷಿಸಿ",
+        "history": "ಸ್ಕ್ಯಾನ್ ಇತಿಹಾಸ ನೋಡಿ"
+      },
+      "formats": "JPG / PNG · ಪ್ರತಿ ಫೋಟೋದಲ್ಲಿ ಒಂದು ಸ್ಪಷ್ಟ ಎಲೆ",
+      "artLabel": "ಒಂದು ಚಿಕ್ಕ ವಿವರ. ಒಂದು ದೊಡ್ಡ ವ್ಯತ್ಯಾಸ.",
+      "artCaption": {
+        "main": "ಗಮನಿಸಿ. ಅರ್ಥಮಾಡಿಕೊಳ್ಳಿ. ಅನ್ವೇಷಿಸಿ.",
+        "sub": "01 / ಎಲೆಯ ಅಧ್ಯಯನ"
+      },
+      "workflow": {
+        "eyebrow": "ಫೋಟೋದಿಂದ ಮಾಹಿತಿಯವರೆಗೆ",
+        "title": "ಮೂರು ಸರಳ ಹಂತಗಳು.",
+        "subtitle": "ಸ್ಪಷ್ಟ ಫೋಟೋ ಉತ್ತಮ ಆರಂಭಕ್ಕೆ ನೆರವಾಗುತ್ತದೆ.",
+        "steps": [
+          {
+            "number": "01",
+            "title": "ನಿಮ್ಮ ಎಲೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+            "detail": "ನೈಸರ್ಗಿಕ ಬೆಳಕಿನಲ್ಲಿ ಒಂದು ಟೊಮ್ಯಾಟೊ ಎಲೆಯ ಫೋಟೋ ತೆಗೆಯಿರಿ. ಎಲೆ ಸ್ಪಷ್ಟವಾಗಿ ಮತ್ತು ಚಿತ್ರದಲ್ಲಿ ಪೂರ್ಣವಾಗಿ ಕಾಣಲಿ."
+          },
+          {
+            "number": "02",
+            "title": "ವಿಶ್ಲೇಷಣೆ ನಡೆಸಿ",
+            "detail": "ಮಾದರಿ ಕಲಿತ ಮೂರು ವರ್ಗಗಳೊಂದಿಗೆ ಹೋಲಿಸಲು ನಿಮ್ಮ ಫೋಟೋ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ."
+          },
+          {
+            "number": "03",
+            "title": "ಫಲಿತಾಂಶ ನೋಡಿ",
+            "detail": "ಅಂದಾಜು, ಮಾದರಿಯ ವಿಶ್ವಾಸ ಮಟ್ಟ ಮತ್ತು ಮಾಹಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ. ಉಳಿಸಿದ ಸ್ಕ್ಯಾನ್‌ಗಳನ್ನು ಮತ್ತೆ ನೋಡಬಹುದು."
+          }
+        ]
+      },
+      "scope": {
+        "eyebrow": "ಪ್ರಸ್ತುತ ಮಾದರಿಯ ವ್ಯಾಪ್ತಿ",
+        "title": "ಒಂದು ಬೆಳೆ. ಮೂರು ವರ್ಗಗಳು.",
+        "pills": [
+          "ಆರೋಗ್ಯಕರ",
+          "ಆರಂಭಿಕ ಅಂಗಮಾರಿ",
+          "ತಡವಾದ ಅಂಗಮಾರಿ"
+        ]
+      },
+      "note": "<strong>ಪ್ರಾಥಮಿಕ ಪರಿಶೀಲನೆ; ಖಚಿತ ರೋಗನಿರ್ಣಯವಲ್ಲ.</strong> ಈ ವಿದ್ಯಾರ್ಥಿ ಯೋಜನೆಯ ಅಂದಾಜುಗಳು ತಪ್ಪಾಗಬಹುದು, ಹೆಚ್ಚಿನ ವಿಶ್ವಾಸದ ಅಂದಾಜುಗಳೂ ಸಹ. ಇತರ ರೋಗಗಳು ಈ ಮೂರು ವರ್ಗಗಳ ವ್ಯಾಪ್ತಿಗೆ ಬರುವುದಿಲ್ಲ. ಚಿಕಿತ್ಸೆಗೆ ಮೊದಲು ಕೃಷಿ ತಜ್ಞರ ಸಲಹೆ ಪಡೆಯಿರಿ.",
+      "checkingConnection": "ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ",
+      "modelConnected": "ಮಾದರಿ ಸಂಪರ್ಕಗೊಂಡಿದೆ",
+      "modelUnavailableDemo": "ಮಾದರಿ ಲಭ್ಯವಿಲ್ಲ · ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮೋಡ್",
+      "offline": "ಸಂಪರ್ಕವಿಲ್ಲ · AgriSightAI ಲಾಂಚರ್ ತೆರೆಯಿರಿ",
+      "yourCropCompanion": "ನಿಮ್ಮ ಬೆಳೆಯ ಸಂಗಾತಿ",
+      "tomatoLeafAnalysis": "ಟೊಮ್ಯಾಟೊ ಎಲೆ ವಿಶ್ಲೇಷಣೆ",
+      "turnLeafPhoto": "ಎಲೆಯ ಫೋಟೋ ಮೂಲಕ ಪ್ರಾಥಮಿಕ ಪರಿಶೀಲನೆ ಮಾಡಿ. ಆರೋಗ್ಯಕರ ಟೊಮ್ಯಾಟೊ ಎಲೆ, ಆರಂಭಿಕ ಅಂಗಮಾರಿ ಮತ್ತು ತಡವಾದ ಅಂಗಮಾರಿ ಕುರಿತು ಮಾದರಿಯ ಅಂದಾಜುಗಳನ್ನು ನೋಡಿ.",
+      "analyzeLeaf": "ಎಲೆಯನ್ನು ವಿಶ್ಲೇಷಿಸಿ",
+      "viewScanHistory": "ಸ್ಕ್ಯಾನ್ ಇತಿಹಾಸ ನೋಡಿ",
+      "jpgPng": "JPG / PNG · ಪ್ರತಿ ಫೋಟೋದಲ್ಲಿ ಒಂದು ಸ್ಪಷ್ಟ ಎಲೆ",
+      "littleDetailBigDifference": "ಒಂದು ಚಿಕ್ಕ ವಿವರ. ಒಂದು ದೊಡ್ಡ ವ್ಯತ್ಯಾಸ.",
+      "observeUnderstandExplore": "ಗಮನಿಸಿ. ಅರ್ಥಮಾಡಿಕೊಳ್ಳಿ. ಅನ್ವೇಷಿಸಿ.",
+      "leafStudy": "01 / ಎಲೆಯ ಅಧ್ಯಯನ",
+      "fromPhotoToInsight": "ಫೋಟೋದಿಂದ ಮಾಹಿತಿಯವರೆಗೆ",
+      "threeSimpleSteps": "ಮೂರು ಸರಳ ಹಂತಗಳು.",
+      "clearPhotoBetter": "ಸ್ಪಷ್ಟ ಫೋಟೋ ಉತ್ತಮ ಆರಂಭಕ್ಕೆ ನೆರವಾಗುತ್ತದೆ.",
+      "currentModelScope": "ಪ್ರಸ್ತುತ ಮಾದರಿಯ ವ್ಯಾಪ್ತಿ",
+      "oneCropThreeCategories": "ಒಂದು ಬೆಳೆ. ಮೂರು ವರ್ಗಗಳು.",
+      "step1": {
+        "number": "01",
+        "title": "ನಿಮ್ಮ ಎಲೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+        "detail": "ನೈಸರ್ಗಿಕ ಬೆಳಕಿನಲ್ಲಿ ಒಂದು ಟೊಮ್ಯಾಟೊ ಎಲೆಯ ಫೋಟೋ ತೆಗೆಯಿರಿ. ಎಲೆ ಸ್ಪಷ್ಟವಾಗಿ ಮತ್ತು ಚಿತ್ರದಲ್ಲಿ ಪೂರ್ಣವಾಗಿ ಕಾಣಲಿ."
+      },
+      "step2": {
+        "number": "02",
+        "title": "ವಿಶ್ಲೇಷಣೆ ನಡೆಸಿ",
+        "detail": "ಮಾದರಿ ಕಲಿತ ಮೂರು ವರ್ಗಗಳೊಂದಿಗೆ ಹೋಲಿಸಲು ನಿಮ್ಮ ಫೋಟೋ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ."
+      },
+      "step3": {
+        "number": "03",
+        "title": "ಫಲಿತಾಂಶ ನೋಡಿ",
+        "detail": "ಅಂದಾಜು, ಮಾದರಿಯ ವಿಶ್ವಾಸ ಮಟ್ಟ ಮತ್ತು ಮಾಹಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ. ಉಳಿಸಿದ ಸ್ಕ್ಯಾನ್‌ಗಳನ್ನು ಮತ್ತೆ ನೋಡಬಹುದು."
+      },
+      "closerLook": "ಹತ್ತಿರದಿಂದ ನೋಡಿ.",
+      "healthierStart": "ಆರೋಗ್ಯಕರ ಆರಂಭ.",
+      "firstCheckNotDiagnosis": "ಪ್ರಾಥಮಿಕ ಪರಿಶೀಲನೆ; ಖಚಿತ ರೋಗನಿರ್ಣಯವಲ್ಲ.",
+      "studentProjectCanMistake": "ಈ ವಿದ್ಯಾರ್ಥಿ ಯೋಜನೆಯ ಅಂದಾಜುಗಳು ತಪ್ಪಾಗಬಹುದು, ಹೆಚ್ಚಿನ ವಿಶ್ವಾಸದ ಅಂದಾಜುಗಳೂ ಸಹ. ಇತರ ರೋಗಗಳು ಈ ಮೂರು ವರ್ಗಗಳ ವ್ಯಾಪ್ತಿಗೆ ಬರುವುದಿಲ್ಲ. ಚಿಕಿತ್ಸೆಗೆ ಮೊದಲು ಕೃಷಿ ತಜ್ಞರ ಸಲಹೆ ಪಡೆಯಿರಿ."
+    },
+    "detection": {
+      "title": "ಟೊಮ್ಯಾಟೊ ಎಲೆಯನ್ನು ವಿಶ್ಲೇಷಿಸಿ",
+      "subtitle": "ಸ್ಪಷ್ಟ ಫೋಟೋ ಆಯ್ಕೆಮಾಡಿ. ತರಬೇತಿ ಪಡೆದ ಮೂರು ವರ್ಗಗಳಲ್ಲಿ ಮಾದರಿಯ ಅಂದಾಜನ್ನು ನೋಡಿ.",
+      "upload": {
+        "title": "ಎಲೆಯ ಚಿತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
+        "dropZone": {
+          "text": "ಟೊಮ್ಯಾಟೊ ಎಲೆಯ ಚಿತ್ರವನ್ನು ಇಲ್ಲಿ ಎಳೆದು ಬಿಡಿ ಅಥವಾ ಆಯ್ಕೆಮಾಡಲು ಕ್ಲಿಕ್ ಮಾಡಿ",
+          "hint": "JPG, JPEG, PNG ಬೆಂಬಲಿತ (ಗರಿಷ್ಠ 10MB)"
+        },
+        "remove": "ತೆಗೆದುಹಾಕಿ",
+        "fileInfo": {
+          "name": "ಫೈಲ್ ಹೆಸರು",
+          "size": "ಫೈಲ್ ಗಾತ್ರ"
+        },
+        "analyzeBtn": "ಬೆಳೆಯನ್ನು ವಿಶ್ಲೇಷಿಸಿ",
+        "analyzing": "ವಿಶ್ಲೇಷಿಸಲಾಗುತ್ತಿದೆ...",
+        "demoNotice": "ವಿಶ್ಲೇಷಣೆಗೆ ಸರ್ವರ್‌ನಲ್ಲಿ ತರಬೇತಿ ಪಡೆದ ಮಾದರಿ ಲೋಡ್ ಆಗಿರಬೇಕು.",
+        "validation": {
+          "invalidType": "ದಯವಿಟ್ಟು JPG, JPEG ಅಥವಾ PNG ಚಿತ್ರವನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+          "maxSize": "ಫೈಲ್ ಗಾತ್ರ 10MB ಗಿಂತ ಕಡಿಮೆ ಇರಬೇಕು.",
+          "noFile": "ಮೊದಲು ಒಂದು ಚಿತ್ರವನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+        }
+      },
+      "preview": {
+        "title": "ಚಿತ್ರದ ಪೂರ್ವವೀಕ್ಷಣೆ ಮತ್ತು ಮಾರ್ಗಸೂಚಿಗಳು",
+        "previewCaption": "ಆಯ್ಕೆಮಾಡಿದ ಚಿತ್ರ ವಿಶ್ಲೇಷಣೆಗೆ ಸಿದ್ಧವಾಗಿದೆ",
+        "guidelines": {
+          "title": "ಉತ್ತಮ ಫಲಿತಾಂಶಗಳಿಗಾಗಿ ಸಲಹೆಗಳು",
+          "items": [
+            "ಒಂದು ಟೊಮ್ಯಾಟೊ ಎಲೆಯ ಸ್ಪಷ್ಟ, ಉತ್ತಮ ಬೆಳಕಿನ ಫೋಟೋ ಬಳಸಿ",
+            "ಎಲೆಯನ್ನು ಸರಳ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಇರಿಸಿ (ಬಿಳಿ ಕಾಗದ ಸೂಕ್ತ)",
+            "ಅಂಚುಗಳೂ ಸೇರಿದಂತೆ ಸಂಪೂರ್ಣ ಎಲೆ ಕಾಣುವಂತೆ ಚಿತ್ರ ತೆಗೆಯಿರಿ",
+            "ನೆರಳು, ಪ್ರತಿಫಲನ ಮತ್ತು ಮಸುಕಾದ ಚಿತ್ರಗಳನ್ನು ತಪ್ಪಿಸಿ",
+            "ಕ್ಯಾಮೆರಾವನ್ನು ಎಲೆಯ ಮೇಲ್ಮೈಗೆ ಸಮಾನಾಂತರವಾಗಿ ಹಿಡಿಯಿರಿ"
+          ]
+        },
+        "categories": {
+          "title": "ಮಾದರಿಯ ವರ್ಗಗಳು",
+          "tags": {
+            "healthy": "ಆರೋಗ್ಯಕರ",
+            "earlyBlight": "ಆರಂಭಿಕ ಅಂಗಮಾರಿ",
+            "lateBlight": "ತಡವಾದ ಅಂಗಮಾರಿ"
+          }
+        }
+      },
+      "invalidFileType": "ದಯವಿಟ್ಟು JPG, JPEG ಅಥವಾ PNG ಚಿತ್ರವನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+      "fileSizeLimit": "ಫೈಲ್ ಗಾತ್ರ 10MB ಗಿಂತ ಕಡಿಮೆ ಇರಬೇಕು.",
+      "selectImageFirst": "ಮೊದಲು ಒಂದು ಚಿತ್ರವನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+      "analyzeTomatoLeaf": "ಟೊಮ್ಯಾಟೊ ಎಲೆಯನ್ನು ವಿಶ್ಲೇಷಿಸಿ",
+      "chooseClearPhoto": "ಸ್ಪಷ್ಟ ಫೋಟೋ ಆಯ್ಕೆಮಾಡಿ. ತರಬೇತಿ ಪಡೆದ ಮೂರು ವರ್ಗಗಳಲ್ಲಿ ಮಾದರಿಯ ಅಂದಾಜನ್ನು ನೋಡಿ.",
+      "uploadLeafImage": "ಎಲೆಯ ಚಿತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
+      "dragDropOrClick": "ಟೊಮ್ಯಾಟೊ ಎಲೆಯ ಚಿತ್ರವನ್ನು ಇಲ್ಲಿ ಎಳೆದು ಬಿಡಿ ಅಥವಾ ಆಯ್ಕೆಮಾಡಲು ಕ್ಲಿಕ್ ಮಾಡಿ",
+      "supportsJpgPng": "JPG, JPEG, PNG ಬೆಂಬಲಿತ (ಗರಿಷ್ಠ 10MB)",
+      "remove": "ತೆಗೆದುಹಾಕಿ",
+      "analyzing": "ವಿಶ್ಲೇಷಿಸಲಾಗುತ್ತಿದೆ...",
+      "analyzeCrop": "ಬೆಳೆಯನ್ನು ವಿಶ್ಲೇಷಿಸಿ",
+      "demoNotice": "ವಿಶ್ಲೇಷಣೆಗೆ ಸರ್ವರ್‌ನಲ್ಲಿ ತರಬೇತಿ ಪಡೆದ ಮಾದರಿ ಲೋಡ್ ಆಗಿರಬೇಕು.",
+      "imagePreviewGuidelines": "ಚಿತ್ರದ ಪೂರ್ವವೀಕ್ಷಣೆ ಮತ್ತು ಮಾರ್ಗಸೂಚಿಗಳು",
+      "selectedImageReady": "ಆಯ್ಕೆಮಾಡಿದ ಚಿತ್ರ ವಿಶ್ಲೇಷಣೆಗೆ ಸಿದ್ಧವಾಗಿದೆ",
+      "tipsForBestResults": "ಉತ್ತಮ ಫಲಿತಾಂಶಗಳಿಗಾಗಿ ಸಲಹೆಗಳು",
+      "modelCategories": "ಮಾದರಿಯ ವರ್ಗಗಳು",
+      "tipClearWellLit": "ಒಂದು ಟೊಮ್ಯಾಟೊ ಎಲೆಯ ಸ್ಪಷ್ಟ, ಉತ್ತಮ ಬೆಳಕಿನ ಫೋಟೋ ಬಳಸಿ",
+      "tipPlainBackground": "ಎಲೆಯನ್ನು ಸರಳ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಇರಿಸಿ (ಬಿಳಿ ಕಾಗದ ಸೂಕ್ತ)",
+      "tipCaptureEntireLeaf": "ಅಂಚುಗಳೂ ಸೇರಿದಂತೆ ಸಂಪೂರ್ಣ ಎಲೆ ಕಾಣುವಂತೆ ಚಿತ್ರ ತೆಗೆಯಿರಿ",
+      "tipAvoidShadowsGlare": "ನೆರಳು, ಪ್ರತಿಫಲನ ಮತ್ತು ಮಸುಕಾದ ಚಿತ್ರಗಳನ್ನು ತಪ್ಪಿಸಿ",
+      "tipHoldCameraParallel": "ಕ್ಯಾಮೆರಾವನ್ನು ಎಲೆಯ ಮೇಲ್ಮೈಗೆ ಸಮಾನಾಂತರವಾಗಿ ಹಿಡಿಯಿರಿ",
+      "demoModeError": "ತರಬೇತಿ ಪಡೆದ ಮಾದರಿ ಲಭ್ಯವಿಲ್ಲ. ಯಾವುದೇ ಅಂದಾಜು ನೀಡಲಾಗಿಲ್ಲ.",
+      "noScanIdError": "ಸರ್ವರ್‌ನಿಂದ ಸ್ಕ್ಯಾನ್ ಗುರುತು ಸಂಖ್ಯೆ ಬಂದಿಲ್ಲ.",
+      "analysisError": "ವಿಶ್ಲೇಷಣೆ ವಿಫಲವಾಗಿದೆ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+      "dropZoneLabel": "ಟೊಮ್ಯಾಟೊ ಎಲೆಯ ಚಿತ್ರ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
+      "chooseImageFile": "ಚಿತ್ರದ ಫೈಲ್ ಆಯ್ಕೆಮಾಡಿ",
+      "selectedTomatoLeaf": "ಆಯ್ಕೆಮಾಡಿದ ಟೊಮ್ಯಾಟೊ ಎಲೆ",
+      "removeImage": "ಚಿತ್ರ ತೆಗೆದುಹಾಕಿ",
+      "tomatoLeafPreview": "ಟೊಮ್ಯಾಟೊ ಎಲೆಯ ಪೂರ್ವವೀಕ್ಷಣೆ"
+    },
+    "results": {
+      "title": "ವಿಶ್ಲೇಷಣೆಯ ಫಲಿತಾಂಶಗಳು",
+      "scannedOn": "ಸ್ಕ್ಯಾನ್ ಮಾಡಿದ ದಿನಾಂಕ",
+      "demoMode": "ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮೋಡ್: ಈ ದಾಖಲೆಗೆ AI ರೋಗನಿರ್ಣಯ ಮಾಡಲಾಗಿಲ್ಲ.",
+      "actions": {
+        "newScan": "ಹೊಸ ಸ್ಕ್ಯಾನ್",
+        "history": "ಇತಿಹಾಸ",
+        "print": "ವರದಿ ಮುದ್ರಿಸಿ",
+        "scanAnother": "ಮತ್ತೊಂದು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ"
+      },
+      "audio": {
+        "listen": "ಫಲಿತಾಂಶವನ್ನು ಕೇಳಿ",
+        "listenDetails": "ವಿವರಗಳನ್ನು ಕೇಳಿ",
+        "stop": "ಆಡಿಯೋ ನಿಲ್ಲಿಸಿ",
+        "unavailable": "ಈ ಭಾಷೆಯಲ್ಲಿ ಆಡಿಯೋ ಲಭ್ಯವಿಲ್ಲ"
+      },
+      "resultCard": {
+        "title": "ಪತ್ತೆಯ ಫಲಿತಾಂಶ",
+        "imageAlt": "ಟೊಮ್ಯಾಟೊ ಎಲೆ - {disease}",
+        "badge": {
+          "demo": "ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ದಾಖಲೆ",
+          "healthy": "ಅಂದಾಜು: ಆರೋಗ್ಯಕರ",
+          "disease": "ಅಂದಾಜು: ರೋಗ"
+        },
+        "confidence": {
+          "label": "ಮಾದರಿಯ ವಿಶ್ವಾಸ ಮಟ್ಟ",
+          "notAvailable": "ಲಭ್ಯವಿಲ್ಲ",
+          "value": "{confidence}%",
+          "indicator": "ಇದು ಮಾದರಿಯ ಅಂಕ; ಸರಿಯಾದ ಫಲಿತಾಂಶದ ಖಾತರಿಯಲ್ಲ. ಚಿಕಿತ್ಸೆಗೆ ಮೊದಲು ದೃಢೀಕರಿಸಿ."
+        }
+      },
+      "details": {
+        "titleHealthy": "ಸಸ್ಯದ ಆರೋಗ್ಯ ಮೌಲ್ಯಮಾಪನ",
+        "titleDisease": "ರೋಗದ ಮಾಹಿತಿ",
+        "description": "ವಿವರಣೆ",
+        "symptoms": {
+          "healthy": "ಆರೋಗ್ಯಕರ ಎಲೆಯ ಸಾಮಾನ್ಯ ಲಕ್ಷಣಗಳು",
+          "disease": "ಸಾಮಾನ್ಯ ಲಕ್ಷಣಗಳು"
+        },
+        "causes": {
+          "healthy": "ಸಾಮಾನ್ಯ ಬೆಳವಣಿಗೆಯ ಪರಿಸ್ಥಿತಿಗಳು",
+          "disease": "ಸಂಭವನೀಯ ಕಾರಣಗಳು"
+        },
+        "treatment": {
+          "healthy": "ಬೆಳೆ ಆರೈಕೆ",
+          "disease": "ಶಿಫಾರಸು ಮಾಡಿದ ಚಿಕಿತ್ಸೆ"
+        },
+        "prevention": "ತಡೆಗಟ್ಟುವ ಸಲಹೆಗಳು"
+      },
+      "disclaimer": "<strong>ಮುಖ್ಯ ಸೂಚನೆ:</strong> ಈ AI ಸಾಧನ ಪ್ರಾಥಮಿಕ ವಿಶ್ಲೇಷಣೆಯನ್ನು ಮಾತ್ರ ನೀಡುತ್ತದೆ. ಸರಿಯಾದ ರೋಗನಿರ್ಣಯ ಮತ್ತು ಚಿಕಿತ್ಸೆಯ ಯೋಜನೆಗಾಗಿ ಸ್ಥಳೀಯ ಕೃಷಿ ವಿಸ್ತರಣಾಧಿಕಾರಿ, ಸಸ್ಯರೋಗ ತಜ್ಞ ಅಥವಾ ಪ್ರಮಾಣಿತ ಬೆಳೆ ಸಲಹೆಗಾರರನ್ನು ಸಂಪರ್ಕಿಸಿ. ರೋಗ ನಿರ್ವಹಣೆಯಲ್ಲಿ ಸಮಗ್ರ ಕೀಟ ನಿರ್ವಹಣೆಯ ತತ್ವಗಳು ಮತ್ತು ಸ್ಥಳೀಯ ನಿಯಮಗಳನ್ನು ಪಾಲಿಸಬೇಕು.",
+      "error": {
+        "notFound": "ಸ್ಕ್ಯಾನ್ ಕಂಡುಬಂದಿಲ್ಲ",
+        "message": "ಸ್ಕ್ಯಾನ್ ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
+      },
+      "loading": "ಫಲಿತಾಂಶಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...",
+      "unknownDescription": "ಈ ದಾಖಲೆಗೆ ಪರಿಶೀಲಿತ ರೋಗ ವಿಶ್ಲೇಷಣೆ ಲಭ್ಯವಿಲ್ಲ.",
+      "unknownTreatment": "ಚಿಕಿತ್ಸೆಯ ಶಿಫಾರಸು ಲಭ್ಯವಿಲ್ಲ."
+    },
+    "history": {
+      "title": "ಸ್ಕ್ಯಾನ್ ಇತಿಹಾಸ",
+      "subtitle": "ಹಿಂದಿನ ವಿಶ್ಲೇಷಣೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ. ಸಂಪೂರ್ಣ ವಿವರಗಳಿಗೆ ಕಾರ್ಡ್ ತೆರೆಯಿರಿ.",
+      "empty": {
+        "title": "ಇನ್ನೂ ಸ್ಕ್ಯಾನ್‌ಗಳಿಲ್ಲ",
+        "description": "ನಿಮ್ಮ ಮೊದಲ ವಿಶ್ಲೇಷಣೆಯನ್ನು ಇಲ್ಲಿ ನೋಡಲು ಟೊಮ್ಯಾಟೊ ಎಲೆಯ ಚಿತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ.",
+        "action": "ನಿಮ್ಮ ಮೊದಲ ಎಲೆಯನ್ನು ವಿಶ್ಲೇಷಿಸಿ",
+        "startDetection": "ನಿಮ್ಮ ಮೊದಲ ಎಲೆಯನ್ನು ವಿಶ್ಲೇಷಿಸಿ"
+      },
+      "card": {
+        "date": "ದಿನಾಂಕ",
+        "confidence": {
+          "high": "ಹೆಚ್ಚು",
+          "medium": "ಮಧ್ಯಮ",
+          "low": "ಕಡಿಮೆ",
+          "demo": "ಲಭ್ಯವಿಲ್ಲ",
+          "value": "ಮಾದರಿಯ ಅಂಕ: {confidence}%"
+        },
+        "actions": {
+          "view": "ವಿವರಗಳನ್ನು ನೋಡಿ",
+          "delete": "ಅಳಿಸಿ",
+          "viewDetails": "ವಿವರಗಳನ್ನು ನೋಡಿ"
+        },
+        "imageAlt": "ಟೊಮ್ಯಾಟೊ ಎಲೆ - {disease}",
+        "badge": {
+          "demo": "ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ದಾಖಲೆ",
+          "healthy": "ಅಂದಾಜು: ಆರೋಗ್ಯಕರ",
+          "disease": "ಅಂದಾಜು: ರೋಗ"
+        }
+      },
+      "deleteModal": {
+        "title": "ಸ್ಕ್ಯಾನ್ ಅಳಿಸಿ",
+        "message": "ಈ ಸ್ಕ್ಯಾನ್ ಅಳಿಸಲು ಖಚಿತವಾಗಿದ್ದೀರಾ? ಈ ಕ್ರಿಯೆಯನ್ನು ಹಿಂದಿರುಗಿಸಲಾಗುವುದಿಲ್ಲ.",
+        "cancel": "ರದ್ದುಮಾಡಿ",
+        "confirm": "ಅಳಿಸಿ"
+      },
+      "loading": "ಇತಿಹಾಸವನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...",
+      "retry": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+      "actions": {
+        "newScan": "ಹೊಸ ಸ್ಕ್ಯಾನ್"
+      },
+      "modal": {
+        "deleteTitle": "ಸ್ಕ್ಯಾನ್ ಅಳಿಸಿ",
+        "confirmMessage": "ಈ ಸ್ಕ್ಯಾನ್ ಅಳಿಸಲು ಖಚಿತವಾಗಿದ್ದೀರಾ? ಈ ಕ್ರಿಯೆಯನ್ನು ಹಿಂದಿರುಗಿಸಲಾಗುವುದಿಲ್ಲ.",
+        "cancel": "ರದ್ದುಮಾಡಿ",
+        "confirmDelete": "ಅಳಿಸಿ",
+        "removesImage": "ಉಳಿಸಿದ ಚಿತ್ರವೂ ಅಳಿಸಲ್ಪಡುತ್ತದೆ."
+      },
+      "error": "ಇತಿಹಾಸ ಲೋಡ್ ಆಗಲಿಲ್ಲ: {error}",
+      "scansCount": "ನಿಮ್ಮ ಇತಿಹಾಸದಲ್ಲಿ {count} ಸ್ಕ್ಯಾನ್‌ಗಳು"
+    },
+    "myPlants": {
+      "title": "ನನ್ನ ಸಸ್ಯಗಳು",
+      "subtitle": "ನಿಮ್ಮ ಟೊಮ್ಯಾಟೊ ಸಸ್ಯಗಳು ಮತ್ತು ಅವುಗಳ ಸ್ಕ್ಯಾನ್ ಇತಿಹಾಸವನ್ನು ನೋಡಿ",
+      "emptyTitle": "ಇನ್ನೂ ಯಾವುದೇ ಸಸ್ಯಗಳಿಲ್ಲ",
+      "emptyDescription": "ಸ್ಕ್ಯಾನ್‌ಗಳನ್ನು ನೋಡಲು ಮೊದಲು ಒಂದು ಸಸ್ಯವನ್ನು ರಚಿಸಿ",
+      "createButton": "ಸಸ್ಯ ಸೇರಿಸಿ",
+      "modal": {
+        "title": "ಹೊಸ ಸಸ್ಯ ಸೇರಿಸಿ",
+        "nameLabel": "ಸಸ್ಯದ ಹೆಸರು",
+        "namePlaceholder": "ಉದಾ: ಚೆರೀ ಟೊಮ್ಯಾಟೊ #1",
+        "locationLabel": "ಸ್ಥಳ (ಐಚ್ಛಿಕ)",
+        "locationPlaceholder": "ಉದಾ: ಹಿತ್ತಲ ತೋಟ, ಬಾಲ್ಕನಿಯಲ್ಲಿರುವ ಕುಂಡ",
+        "cancel": "ರದ್ದುಮಾಡಿ",
+        "create": "ರಚಿಸಿ"
+      },
+      "plantCard": {
+        "scansCount": "ಸ್ಕ್ಯಾನ್‌ಗಳು: {count}",
+        "viewTimeline": "ಟೈಮ್‌ಲೈನ್ ನೋಡಿ"
+      }
+    },
+    "plantDetail": {
+      "title": "ಸಸ್ಯದ ಟೈಮ್‌ಲೈನ್",
+      "backToPlants": "ನನ್ನ ಸಸ್ಯಗಳಿಗೆ ಹಿಂದಿರುಗಿ",
+      "timelineTitle": "ಸ್ಕ್ಯಾನ್ ಇತಿಹಾಸ",
+      "noScans": "ಈ ಸಸ್ಯಕ್ಕೆ ಇನ್ನೂ ಯಾವುದೇ ಸ್ಕ್ಯಾನ್‌ಗಳನ್ನು ಜೋಡಿಸಲಾಗಿಲ್ಲ"
+    },
+    "common": {
+      "loading": "ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...",
+      "error": "ದೋಷ",
+      "retry": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+      "save": "ಉಳಿಸಿ",
+      "cancel": "ರದ್ದುಮಾಡಿ",
+      "confirm": "ದೃಢೀಕರಿಸಿ",
+      "delete": "ಅಳಿಸಿ",
+      "edit": "ಸಂಪಾದಿಸಿ",
+      "view": "ವೀಕ್ಷಿಸಿ",
+      "close": "ಮುಚ್ಚಿ",
+      "back": "ಹಿಂದಕ್ಕೆ",
+      "next": "ಮುಂದೆ",
+      "previous": "ಹಿಂದಿನ",
+      "submit": "ಸಲ್ಲಿಸಿ"
+    },
+    "diseaseNames": {
+      "Tomato Healthy": "ಆರೋಗ್ಯಕರ ಟೊಮ್ಯಾಟೊ ಎಲೆ",
+      "Tomato Early Blight": "ಟೊಮ್ಯಾಟೊ ಆರಂಭಿಕ ಅಂಗಮಾರಿ",
+      "Tomato Late Blight": "ಟೊಮ್ಯಾಟೊ ತಡವಾದ ಅಂಗಮಾರಿ"
+    },
+    "diseaseDetails": {
+      "healthy": {
+        "description": "ಮಾದರಿಯ ಅಂದಾಜಿನ ಪ್ರಕಾರ ಇದು ಆರೋಗ್ಯಕರ ಟೊಮ್ಯಾಟೊ ಎಲೆ. ಆದರೂ ಇತರ ರೋಗಗಳು ಅಥವಾ ಸಮಸ್ಯೆಗಳು ಇಲ್ಲವೆಂದು ಖಚಿತವಾಗಿ ಹೇಳಲಾಗುವುದಿಲ್ಲ.",
+        "symptoms": [
+          "ಹಸಿರು, ತಾಜಾ ಎಲೆಗಳು",
+          "ಕಲೆಗಳು ಅಥವಾ ಗಾಯಗಳು ಕಾಣಿಸದಿರುವುದು",
+          "ಎಲೆಯ ಸಾಮಾನ್ಯ ವಿನ್ಯಾಸ",
+          "ಆರೋಗ್ಯಕರ ಬೆಳವಣಿಗೆ"
+        ],
+        "causes": [
+          "ಸರಿಯಾದ ನೀರಾವರಿ ಮತ್ತು ನೀರು ಹರಿದುಹೋಗುವ ವ್ಯವಸ್ಥೆ",
+          "ಸಾಕಷ್ಟು ಸೂರ್ಯನ ಬೆಳಕು",
+          "ಉತ್ತಮ ಗಾಳಿಯ ಸಂಚಾರ",
+          "ಸಮತೋಲಿತ ಪೋಷಕಾಂಶಗಳು",
+          "ರೋಗರಹಿತ ಬೀಜಗಳು ಅಥವಾ ಸಸಿಗಳು"
+        ],
+        "treatment": "ನಿಯಮಿತ ಆರೈಕೆ ಮುಂದುವರಿಸಿ ಮತ್ತು ಸಸ್ಯವನ್ನು ಗಮನಿಸಿ. ಆರೋಗ್ಯಕರ ಎಂಬ ಅಂದಾಜು ಬಂದರೂ ರೋಗ ಅಥವಾ ಇತರ ಸಮಸ್ಯೆಗಳ ಸಾಧ್ಯತೆ ಇರುತ್ತದೆ.",
+        "prevention": [
+          "ಎಲೆಗಳನ್ನು ಒದ್ದೆ ಮಾಡದೆ ಸಸ್ಯದ ಬುಡಕ್ಕೆ ನೀರು ಹಾಕಿ",
+          "ಪ್ರತಿದಿನ 6–8 ಗಂಟೆಗಳ ನೇರ ಸೂರ್ಯನ ಬೆಳಕು ಒದಗಿಸಿ",
+          "ಗಾಳಿಯ ಸಂಚಾರಕ್ಕಾಗಿ ಸಸ್ಯಗಳ ನಡುವೆ ಸೂಕ್ತ ಅಂತರ ಇರಲಿ",
+          "ಮಣ್ಣು ಚಿಮ್ಮುವುದನ್ನು ತಡೆಯಲು ಮಣ್ಣಿನ ಹೊದಿಕೆ ಬಳಸಿ",
+          "ಪ್ರತಿವರ್ಷ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ",
+          "ಕೊಯ್ಲಿನ ನಂತರ ಸಸ್ಯದ ಅವಶೇಷಗಳನ್ನು ತೆಗೆದುಹಾಕಿ",
+          "ರೋಗದ ಆರಂಭಿಕ ಲಕ್ಷಣಗಳಿಗಾಗಿ ನಿಯಮಿತವಾಗಿ ಪರಿಶೀಲಿಸಿ"
+        ]
+      },
+      "earlyBlight": {
+        "description": "ಆರಂಭಿಕ ಅಂಗಮಾರಿ Alternaria solani ಶಿಲೀಂಧ್ರದಿಂದ ಉಂಟಾಗುವ ಸಾಮಾನ್ಯ ರೋಗ. ಸಾಮಾನ್ಯವಾಗಿ ಹಳೆಯ ಎಲೆಗಳಲ್ಲಿ ಮೊದಲು ಕಾಣಿಸಿಕೊಂಡು, ಒಂದರೊಳಗೊಂದು ವಲಯಗಳಿರುವ ಕಲೆಗಳನ್ನು ಉಂಟುಮಾಡುತ್ತದೆ.",
+        "symptoms": [
+          "ಒಂದರೊಳಗೊಂದು ವಲಯಗಳಿರುವ ಗಾಢ ಕಂದು ಕಲೆಗಳು",
+          "ಕಲೆಗಳ ಸುತ್ತ ಹಳದಿ ಬಣ್ಣ",
+          "ಎಲೆಗಳು ಹಳದಿಯಾಗಿ ಉದುರಬಹುದು",
+          "ಕಾಂಡ ಮತ್ತು ಹಣ್ಣುಗಳಲ್ಲೂ ಕಲೆಗಳು ಕಾಣಬಹುದು",
+          "ಸಾಮಾನ್ಯವಾಗಿ ಕೆಳಗಿನ ಅಥವಾ ಹಳೆಯ ಎಲೆಗಳಲ್ಲಿ ಆರಂಭವಾಗುತ್ತದೆ"
+        ],
+        "causes": [
+          "ಬೆಚ್ಚಗಿನ, ತೇವಾಂಶದ ಹವಾಮಾನ (75–85°F / 24–29°C)",
+          "ಮಳೆ ಅಥವಾ ನೀರಾವರಿಯಿಂದ ಎಲೆಗಳು ದೀರ್ಘಕಾಲ ಒದ್ದೆಯಾಗಿರುವುದು",
+          "ಗಾಳಿಯ ಸಂಚಾರ ಕಡಿಮೆ ಇರುವುದು",
+          "ಮೇಲಿನಿಂದ ನೀರು ಹಾಕುವುದು",
+          "ಮಣ್ಣಿನಲ್ಲಿರುವ ಸೋಂಕಿತ ಸಸ್ಯದ ಅವಶೇಷಗಳು",
+          "ಸೋಂಕಿತ ಬೀಜಗಳು ಅಥವಾ ನಾಟಿ ಸಸಿಗಳು"
+        ],
+        "treatment": [
+          "ಸೋಂಕಿತ ಎಲೆಗಳನ್ನು ತಕ್ಷಣ ತೆಗೆದು ನಾಶಪಡಿಸಿ",
+          "ತಾಮ್ರ ಆಧಾರಿತ ಶಿಲೀಂಧ್ರನಾಶಕ ಅಥವಾ ಕ್ಲೋರೋಥಲೋನಿಲ್ ಬಳಸಿ",
+          "ಸಾವಯವ ಪರ್ಯಾಯವಾಗಿ ಬೇವಿನ ಎಣ್ಣೆ ಬಳಸಿ",
+          "ಸಸ್ಯಗಳ ಸುತ್ತ ಗಾಳಿಯ ಸಂಚಾರ ಸುಧಾರಿಸಿ",
+          "ಎಲೆಗಳ ಬದಲು ಮಣ್ಣಿನ ಮಟ್ಟದಲ್ಲಿ ನೀರು ಹಾಕಿ",
+          "ಮಣ್ಣು ಚಿಮ್ಮದಂತೆ ಮಣ್ಣಿನ ಹೊದಿಕೆ ಬಳಸಿ"
+        ],
+        "prevention": [
+          "ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ (ಅದೇ ಜಾಗದಲ್ಲಿ ಕನಿಷ್ಠ 3 ವರ್ಷ ಟೊಮ್ಯಾಟೊ ಬೆಳೆಯುವುದನ್ನು ತಪ್ಪಿಸಿ)",
+          "ರೋಗನಿರೋಧಕ ಟೊಮ್ಯಾಟೊ ತಳಿಗಳನ್ನು ಬಳಸಿ",
+          "ಸಸ್ಯಗಳ ನಡುವೆ 24–36 ಇಂಚು ಅಂತರ ಇರಲಿ",
+          "ಗಾಳಿಯ ಸಂಚಾರಕ್ಕೆ ಕಂಬ ಅಥವಾ ಚೌಕಟ್ಟಿನ ಆಸರೆ ನೀಡಿ",
+          "ಎಲೆಗಳು ಬೇಗ ಒಣಗಲು ಬೆಳಿಗ್ಗೆ ನೀರು ಹಾಕಿ",
+          "ಹಂಗಾಮಿನ ಕೊನೆಯಲ್ಲಿ ಸಸ್ಯದ ಅವಶೇಷಗಳನ್ನು ತೆಗೆದುಹಾಕಿ",
+          "ಒದ್ದೆಯಾದ ಸಸ್ಯಗಳಲ್ಲಿ ಕೆಲಸ ಮಾಡುವುದನ್ನು ತಪ್ಪಿಸಿ"
+        ]
+      },
+      "lateBlight": {
+        "description": "ತಡವಾದ ಅಂಗಮಾರಿ Phytophthora infestans ಎಂಬ ನೀರಿನ ಶಿಲೀಂಧ್ರದಂತಹ ಜೀವಿಯಿಂದ ಉಂಟಾಗುವ ತೀವ್ರ ರೋಗ. ತಂಪಾದ, ಒದ್ದೆಯಾದ ಪರಿಸ್ಥಿತಿಯಲ್ಲಿ ವೇಗವಾಗಿ ಹರಡಿ ಕೆಲವೇ ದಿನಗಳಲ್ಲಿ ಬೆಳೆಯನ್ನು ನಾಶಮಾಡಬಹುದು.",
+        "symptoms": [
+          "ಎಲೆಗಳಲ್ಲಿ ದೊಡ್ಡ ಗಾಢ ಕಂದು ಅಥವಾ ಕಪ್ಪು ಗಾಯಗಳು",
+          "ತೇವಾಂಶ ಹೆಚ್ಚಿರುವಾಗ ಎಲೆಗಳ ಕೆಳಭಾಗದಲ್ಲಿ ಬಿಳಿ ತುಪ್ಪಳದಂತಹ ಬೆಳವಣಿಗೆ",
+          "ಎಲೆಗಳು ಬೇಗ ಒಣಗಿ ಸಸ್ಯ ಕುಸಿಯುವುದು",
+          "ಹಣ್ಣುಗಳಲ್ಲಿ ಗಾಢ ಬಣ್ಣದ ಗಟ್ಟಿಯಾದ ಗಾಯಗಳು",
+          "ಕಾಂಡದಲ್ಲಿ ಗಾಢ ಕಂದು ಗಾಯಗಳು",
+          "ಸಂಪೂರ್ಣ ಸಸ್ಯ 7–10 ದಿನಗಳಲ್ಲಿ ಸಾಯಬಹುದು"
+        ],
+        "causes": [
+          "ತಂಪಾದ, ಒದ್ದೆಯಾದ ಹವಾಮಾನ (60–70°F / 15–21°C, ಹೆಚ್ಚಿನ ತೇವಾಂಶ)",
+          "ಮಳೆ, ಮಂಜು ಅಥವಾ ಹೆಚ್ಚಿನ ಇಬ್ಬನಿ",
+          "ಹತ್ತಿರದಲ್ಲಿರುವ ಸೋಂಕಿತ ಆಲೂಗಡ್ಡೆ ಅಥವಾ ಟೊಮ್ಯಾಟೊ ಸಸ್ಯಗಳು",
+          "ಸೋಂಕಿತ ಬೀಜಗಳು ಅಥವಾ ನಾಟಿ ಸಸಿಗಳು",
+          "ತಾನಾಗಿಯೇ ಬೆಳೆದ ಆಲೂಗಡ್ಡೆ ಸಸ್ಯಗಳು",
+          "ಗಾಳಿಯಿಂದ ದೂರಕ್ಕೆ ಹರಡುವ ಬೀಜಾಣುಗಳು"
+        ],
+        "treatment": [
+          "ತೀವ್ರ ಸೋಂಕಿತ ಸಸ್ಯಗಳನ್ನು ತಕ್ಷಣ ತೆಗೆದು ನಾಶಪಡಿಸಿ",
+          "ಕ್ಲೋರೋಥಲೋನಿಲ್, ಮ್ಯಾಂಕೋಜೆಬ್ ಅಥವಾ ತಾಮ್ರ ಹೊಂದಿರುವ ಶಿಲೀಂಧ್ರನಾಶಕ ಬಳಸಿ",
+          "ಸಾವಯವ ಆಯ್ಕೆ: ತಾಮ್ರ ಆಧಾರಿತ ಶಿಲೀಂಧ್ರನಾಶಕಗಳು (ಸೀಮಿತ ಪರಿಣಾಮ)",
+          "ಸೋಂಕಿತ ಸಸ್ಯಗಳನ್ನು ಗೊಬ್ಬರಕ್ಕೆ ಹಾಕಬೇಡಿ; ಚೀಲದಲ್ಲಿ ಸಂಗ್ರಹಿಸಿ ವಿಲೇವಾರಿ ಮಾಡಿ",
+          "ಸೋಂಕಿತ ಸಸ್ಯಗಳನ್ನು ಮುಟ್ಟಿದ ನಂತರ ಉಪಕರಣಗಳನ್ನು ಸೋಂಕುರಹಿತಗೊಳಿಸಿ"
+        ],
+        "prevention": [
+          "ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಬೆಳೆಸಿ (ಉದಾ: Defiant, Mountain Magic, Plum Regal)",
+          "ಮೇಲಿನಿಂದ ನೀರು ಹಾಕುವುದನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ತಪ್ಪಿಸಿ",
+          "ಉತ್ತಮ ಗಾಳಿಯ ಸಂಚಾರ ಇರಲಿ",
+          "ತಾನಾಗಿಯೇ ಬೆಳೆದ ಆಲೂಗಡ್ಡೆ ಮತ್ತು ಟೊಮ್ಯಾಟೊ ಸಸ್ಯಗಳನ್ನು ತೆಗೆದುಹಾಕಿ",
+          "ಹವಾಮಾನ ಗಮನಿಸಿ; ತಂಪಾದ ಒದ್ದೆ ಅವಧಿಯಲ್ಲಿ ಬೇಗ ಕ್ರಮವಹಿಸಿ",
+          "ಲಕ್ಷಣಗಳು ಕಾಣುವ ಮೊದಲು ತಡೆಗಟ್ಟುವ ಶಿಲೀಂಧ್ರನಾಶಕ ಬಳಸಿ",
+          "ಸೋಂಕಿತ ಸಸ್ಯಗಳಿಂದ ಬೀಜಗಳನ್ನು ಉಳಿಸಬೇಡಿ"
+        ]
+      }
+    },
+    "diseases": {
+      "healthy": "ಆರೋಗ್ಯಕರ",
+      "earlyBlight": "ಆರಂಭಿಕ ಅಂಗಮಾರಿ",
+      "lateBlight": "ತಡವಾದ ಅಂಗಮಾರಿ"
+    }
+  }
+}

@@ -1,9 +1,11 @@
 import React, { useState, useRef, useCallback, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { request, normalizeScan } from '../api'
+import { useLanguage } from '../context/LanguageContext'
 
 const Detection = () => {
   const navigate = useNavigate()
+  const { t } = useLanguage()
   const fileInputRef = useRef(null)
   const dropZoneRef = useRef(null)
 
@@ -21,11 +23,11 @@ const Detection = () => {
     const maxSize = 10 * 1024 * 1024 // 10MB
 
     if (!allowedTypes.includes(file.type)) {
-      return 'Please select a JPG, JPEG, or PNG image file.'
+      return t('detection.invalidFileType')
     }
 
     if (file.size > maxSize) {
-      return 'File size must be less than 10MB.'
+      return t('detection.fileSizeLimit')
     }
 
     return null
@@ -42,7 +44,7 @@ const Detection = () => {
     setError(null)
     setSelectedFile(file)
     setPreviewUrl(URL.createObjectURL(file))
-  }, [])
+  }, [t])
 
   // Handle drag and drop
   const handleDragOver = (e) => {
@@ -87,7 +89,7 @@ const Detection = () => {
   // Analyze image
   const handleAnalyze = async () => {
     if (!selectedFile) {
-      setError('Please select an image first.')
+      setError(t('detection.selectImageFirst'))
       return
     }
 
@@ -99,11 +101,11 @@ const Detection = () => {
       formData.append('file', selectedFile)
 
       const data = normalizeScan(await request('/predict', { method: 'POST', body: formData }))
-      if (data.demo_mode) throw new Error('The backend is in demo mode. Your image was not analyzed by the trained model. Check the backend model-loading error.')
-      if (data.id == null) throw new Error('The model returned a prediction, but the backend did not return a saved scan ID. Ask the backend to return id from POST /predict.')
+      if (data.demo_mode) throw new Error(t('detection.demoModeError'))
+      if (data.id == null) throw new Error(t('detection.noScanIdError'))
       navigate(`/results/${encodeURIComponent(data.id)}`, { state: { scan: data } })
     } catch (err) {
-      setError(err.message || 'An error occurred during analysis. Please try again.')
+      setError(err.message || t('detection.analysisError'))
     } finally {
       setIsAnalyzing(false)
     }
@@ -112,8 +114,8 @@ const Detection = () => {
   return (
     <div className="detection-page">
       <div className="page-header">
-        <h1 className="page-title">Analyze a tomato leaf</h1>
-        <p className="page-subtitle">Choose a clear photo. Review a prediction across three trained categories.</p>
+        <h1 className="page-title">{t('detection.analyzeTomatoLeaf')}</h1>
+        <p className="page-subtitle">{t('detection.chooseClearPhoto')}</p>
       </div>
 
       {error && (
@@ -127,7 +129,7 @@ const Detection = () => {
         {/* Upload Section */}
         <section className="card upload-section" aria-labelledby="upload-title">
           <div className="card-header">
-            <h2 id="upload-title" className="card-title">Upload Leaf Image</h2>
+            <h2 id="upload-title" className="card-title">{t('detection.uploadLeafImage')}</h2>
           </div>
           <div className="card-body">
             {/* Drop Zone */}
@@ -140,7 +142,7 @@ const Detection = () => {
               onClick={() => fileInputRef.current?.click()}
               role="button"
               tabIndex={0}
-              aria-label="Drop zone for image upload"
+              aria-label={t('detection.dropZoneLabel')}
               onKeyDown={(e) => {
                 if (e.key === 'Enter' || e.key === ' ') {
                   e.preventDefault()
@@ -155,18 +157,18 @@ const Detection = () => {
                 onChange={handleFileInputChange}
                 className="sr-only"
                 id="file-input"
-                aria-label="Choose image file"
+                aria-label={t('detection.chooseImageFile')}
               />
 
               {!selectedFile ? (
                 <div className="drop-zone-content">
                   <UploadCloudIcon aria-hidden="true" />
-                  <p className="drop-zone-text">Drag & drop a tomato leaf image here, or click to browse</p>
-                  <p className="drop-zone-hint">Supports JPG, JPEG, PNG (max 10MB)</p>
+                  <p className="drop-zone-text">{t('detection.dragDropOrClick')}</p>
+                  <p className="drop-zone-hint">{t('detection.supportsJpgPng')}</p>
                 </div>
               ) : (
                 <div className="drop-zone-preview">
-                  <img src={previewUrl} alt="Selected tomato leaf" />
+                  <img src={previewUrl} alt={t('detection.selectedTomatoLeaf')} />
                   <button
                     type="button"
                     className="btn btn-danger remove-btn"
@@ -174,10 +176,10 @@ const Detection = () => {
                       e.stopPropagation()
                       removeFile()
                     }}
-                    aria-label="Remove selected image"
+                    aria-label={t('detection.removeImage')}
                   >
                     <XIcon aria-hidden="true" />
-                    Remove
+                    {t('detection.remove')}
                   </button>
                 </div>
               )}
@@ -205,12 +207,12 @@ const Detection = () => {
               {isAnalyzing ? (
                 <>
                   <span className="spinner spinner-sm" aria-hidden="true"></span>
-                  Analyzing...
+                  {t('detection.analyzing')}
                 </>
               ) : (
                 <>
                   <SearchIcon aria-hidden="true" />
-                  Analyze Crop
+                  {t('detection.analyzeCrop')}
                 </>
               )}
             </button>
@@ -219,7 +221,7 @@ const Detection = () => {
             <div className="demo-notice">
               <InfoIcon aria-hidden="true" />
               <span>
-                Analysis requires the trained model to be loaded in the backend.
+                {t('detection.demoNotice')}
               </span>
             </div>
           </div>
@@ -228,37 +230,37 @@ const Detection = () => {
         {/* Preview / Instructions Section */}
         <section className="card preview-section" aria-labelledby="preview-title">
           <div className="card-header">
-            <h2 id="preview-title" className="card-title">Image Preview & Guidelines</h2>
+            <h2 id="preview-title" className="card-title">{t('detection.imagePreviewGuidelines')}</h2>
           </div>
           <div className="card-body">
             {selectedFile && previewUrl ? (
               <div className="preview-container">
-                <img src={previewUrl} alt="Tomato leaf preview" className="preview-image" />
-                <p className="preview-caption">Selected image ready for analysis</p>
+                <img src={previewUrl} alt={t('detection.tomatoLeafPreview')} className="preview-image" />
+                <p className="preview-caption">{t('detection.selectedImageReady')}</p>
               </div>
             ) : (
               <div className="guidelines">
-                <h3 className="guidelines-title">Tips for Best Results</h3>
+                <h3 className="guidelines-title">{t('detection.tipsForBestResults')}</h3>
                 <ul className="guidelines-list">
                   <li>
                     <CheckIcon aria-hidden="true" />
-                    <span>Use a clear, well-lit photo of a single tomato leaf</span>
+                    <span>{t('detection.tipClearWellLit')}</span>
                   </li>
                   <li>
                     <CheckIcon aria-hidden="true" />
-                    <span>Place leaf on a plain background (white paper works well)</span>
+                    <span>{t('detection.tipPlainBackground')}</span>
                   </li>
                   <li>
                     <CheckIcon aria-hidden="true" />
-                    <span>Capture the entire leaf including edges</span>
+                    <span>{t('detection.tipCaptureEntireLeaf')}</span>
                   </li>
                   <li>
                     <CheckIcon aria-hidden="true" />
-                    <span>Avoid shadows, glare, or blurry images</span>
+                    <span>{t('detection.tipAvoidShadowsGlare')}</span>
                   </li>
                   <li>
                     <CheckIcon aria-hidden="true" />
-                    <span>Hold camera parallel to the leaf surface</span>
+                    <span>{t('detection.tipHoldCameraParallel')}</span>
                   </li>
                 </ul>
               </div>
@@ -266,16 +268,16 @@ const Detection = () => {
 
             {/* Supported diseases info */}
             <div className="supported-diseases">
-              <h3 className="guidelines-title">Model categories</h3>
+              <h3 className="guidelines-title">{t('detection.modelCategories')}</h3>
               <div className="disease-tags">
                 <span className="disease-tag healthy">
-                  <LeafCheckIcon aria-hidden="true" /> Healthy
+                  <LeafCheckIcon aria-hidden="true" /> {t('diseases.healthy')}
                 </span>
                 <span className="disease-tag early-blight">
-                  <LeafSpotIcon aria-hidden="true" /> Early Blight
+                  <LeafSpotIcon aria-hidden="true" /> {t('diseases.earlyBlight')}
                 </span>
                 <span className="disease-tag late-blight">
-                  <LeafSpotIcon aria-hidden="true" /> Late Blight
+                  <LeafSpotIcon aria-hidden="true" /> {t('diseases.lateBlight')}
                 </span>
               </div>
             </div>

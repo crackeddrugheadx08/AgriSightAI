@@ -7,6 +7,9 @@
    - Background: #F7F9F4
    ======================================== */
 
+/* Google Fonts for multilingual support */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&display=swap');
+
 * {
   margin: 0;
   padding: 0;
@@ -37,6 +40,25 @@ body {
   color: var(--text-dark);
   line-height: 1.6;
   min-height: 100vh;
+}
+
+/* Language-specific font families */
+html[lang="kn"] body,
+html[lang="kn"] .language-select,
+html[lang="kn"] button,
+html[lang="kn"] input,
+html[lang="kn"] select,
+html[lang="kn"] textarea {
+  font-family: 'Noto Sans Kannada', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+html[lang="hi"] body,
+html[lang="hi"] .language-select,
+html[lang="hi"] button,
+html[lang="hi"] input,
+html[lang="hi"] select,
+html[lang="hi"] textarea {
+  font-family: 'Noto Sans Devanagari', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 
 .app {
@@ -120,6 +142,39 @@ body {
 .nav-link.active:hover {
   background: #1a5c3a;
   color: var(--white);
+}
+
+/* Language Selector */
+.language-selector {
+  margin-left: 1rem;
+}
+
+.language-select {
+  padding: 0.5rem 2rem 0.5rem 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  background: var(--white);
+  color: var(--text-dark);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%234A5568' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  background-size: 16px;
+  transition: var(--transition);
+  min-width: 140px;
+}
+
+.language-select:hover {
+  border-color: var(--dark-green);
+}
+
+.language-select:focus {
+  outline: none;
+  border-color: var(--dark-green);
+  box-shadow: 0 0 0 3px rgba(23, 77, 50, 0.15);
 }
 
 /* ========================================

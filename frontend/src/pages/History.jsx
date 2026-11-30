@@ -1,8 +1,10 @@
 import React, { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { request, normalizeScan, imageUrl } from '../api'
+import { useLanguage } from '../context/LanguageContext'
 
 const History = () => {
+  const { t, getDiseaseDisplayName } = useLanguage()
   const [scans, setScans] = useState([])
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState(null)
@@ -73,12 +75,12 @@ const History = () => {
     return (
       <div className="history-page">
         <div className="page-header">
-          <h1 className="page-title">Scan History</h1>
-          <p className="page-subtitle">View your previous disease detection scans</p>
+          <h1 className="page-title">{t('history.title')}</h1>
+          <p className="page-subtitle">{t('history.subtitle')}</p>
         </div>
         <div className="loading-overlay">
           <div className="spinner" aria-hidden="true"></div>
-          <p>Loading scan history...</p>
+          <p>{t('history.loading')}</p>
         </div>
       </div>
     )
@@ -88,15 +90,15 @@ const History = () => {
     return (
       <div className="history-page">
         <div className="page-header">
-          <h1 className="page-title">Scan History</h1>
+          <h1 className="page-title">{t('history.title')}</h1>
         </div>
         <div className="alert alert-error">
           <ErrorIcon aria-hidden="true" />
-          <span>Failed to load history: {error}</span>
+          <span>{t('history.error', { error })}</span>
         </div>
         <button className="btn btn-primary mt-3" onClick={fetchHistory}>
           <RefreshIcon aria-hidden="true" />
-          Retry
+          {t('history.retry')}
         </button>
       </div>
     )
@@ -108,12 +110,12 @@ const History = () => {
         <div className="page-header-actions">
           <Link to="/detection" className="btn btn-primary">
             <CameraIcon aria-hidden="true" />
-            New Scan
+            {t('history.actions.newScan')}
           </Link>
         </div>
-        <h1 className="page-title">Scan History</h1>
+        <h1 className="page-title">{t('history.title')}</h1>
         <p className="page-subtitle">
-          {scans.length} scan{scans.length !== 1 ? 's' : ''} in your history
+          {t('history.scansCount', { count: scans.length })}
         </p>
       </div>
 
@@ -121,13 +123,13 @@ const History = () => {
         <div className="card empty-state">
           <div className="card-body text-center">
             <HistoryLargeIcon className="empty-icon" aria-hidden="true" />
-            <h2 className="mt-2">No Scans Yet</h2>
+            <h2 className="mt-2">{t('history.empty.title')}</h2>
             <p className="mt-2" style={{ color: 'var(--text-medium)' }}>
-              Start by scanning your first tomato leaf to detect diseases.
+              {t('history.empty.description')}
             </p>
             <Link to="/detection" className="btn btn-primary mt-3">
               <CameraIcon aria-hidden="true" />
-              Start Detection
+              {t('history.empty.startDetection')}
             </Link>
           </div>
         </div>
@@ -144,7 +146,7 @@ const History = () => {
                   <div className="history-card-image">
                     <img
                       src={imageUrl(scan)}
-                      alt={`Tomato leaf - ${scan.disease_name}`}
+                      alt={t('history.card.imageAlt', { disease: getDiseaseDisplayName(scan.disease_name) })}
                       className="history-card-img"
                       onError={(e) => { e.target.style.display = 'none'; e.target.nextSibling.style.display = 'flex' }}
                     />
@@ -152,15 +154,15 @@ const History = () => {
                       {isHealthy ? <LeafCheckIcon aria-hidden="true" /> : <LeafSpotIcon aria-hidden="true" />}
                     </div>
                     <span className={`history-card-badge ${diseaseType}`}>
-                      {scan.demo_mode ? 'Demo' : isHealthy ? 'Healthy' : 'Disease'}
+                      {scan.demo_mode ? t('history.card.badge.demo') : isHealthy ? t('history.card.badge.healthy') : t('history.card.badge.disease')}
                     </span>
                   </div>
 
                   <div className="history-card-content">
                     <div className="history-card-header">
-                      <h3 className="history-card-title">{scan.disease_name}</h3>
+                      <h3 className="history-card-title">{getDiseaseDisplayName(scan.disease_name)}</h3>
                       <span className={`confidence-tag ${confidenceClass}`}>
-                        {scan.demo_mode ? 'No AI result' : `Model score: ${scan.confidence.toFixed(2)}%`}
+                        {scan.demo_mode ? t('history.card.confidence.demo') : t('history.card.confidence.value', { confidence: scan.confidence.toFixed(2) })}
                       </span>
                     </div>
 
@@ -175,21 +177,21 @@ const History = () => {
                         className="btn btn-primary btn-sm"
                       >
                         <EyeIcon aria-hidden="true" />
-                        View Details
+                        {t('history.card.actions.viewDetails')}
                       </Link>
                       <button
                         type="button"
                         className="btn btn-danger btn-sm"
                         onClick={() => handleDelete(scan.id)}
                         disabled={deletingId === scan.id}
-                        aria-label={`Delete scan ${scan.id}`}
+                        aria-label={t('history.card.actions.delete', { id: scan.id })}
                       >
                         {deletingId === scan.id ? (
                           <span className="spinner spinner-sm" aria-hidden="true"></span>
                         ) : (
                           <TrashIcon aria-hidden="true" />
                         )}
-                        Delete
+                        {t('history.card.actions.delete')}
                       </button>
                     </div>
                   </div>
@@ -203,11 +205,11 @@ const History = () => {
             <div className="modal-overlay" onClick={() => setShowDeleteConfirm(null)}>
               <div className="modal" onClick={(e) => e.stopPropagation()}>
                 <div className="modal-header">
-                  <h3>Delete Scan</h3>
+                  <h3>{t('history.modal.deleteTitle')}</h3>
                 </div>
                 <div className="modal-body">
-                  <p>Are you sure you want to delete this scan? This action cannot be undone.</p>
-                  <p>This will remove the scan record and the associated image.</p>
+                  <p>{t('history.modal.confirmMessage')}</p>
+                  <p>{t('history.modal.removesImage')}</p>
                 </div>
                 <div className="modal-footer">
                   <button
@@ -215,14 +217,14 @@ const History = () => {
                     className="btn btn-secondary"
                     onClick={() => setShowDeleteConfirm(null)}
                   >
-                    Cancel
+                    {t('history.modal.cancel')}
                   </button>
                   <button
                     type="button"
                     className="btn btn-danger"
                     onClick={() => confirmDelete(showDeleteConfirm)}
                   >
-                    Delete
+                    {t('history.modal.confirmDelete')}
                   </button>
                 </div>
               </div>

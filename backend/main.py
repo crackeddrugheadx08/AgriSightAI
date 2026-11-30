@@ -8,7 +8,7 @@ from datetime import datetime
 from typing import List
 import uuid
 
-from database import save_scan, get_all_scans, get_scan_by_id, delete_scan
+from database import save_scan, get_all_scans, get_scan_by_id, delete_scan, create_plant, get_all_plants, get_plant_by_id, assign_scan_to_plant, create_plant_and_assign_scan, unassign_scan, get_scans_by_plant, NotFoundError
 from model import predict, is_demo_mode
 
 app = FastAPI(title="AgriSightAI API", version="1.0.0")
@@ -138,6 +138,126 @@ async def delete_scan_endpoint(scan_id: int):
         raise HTTPException(status_code=500, detail="Failed to delete scan")
 
     return {"message": "Scan deleted successfully"}
+
+import logging
+logging.basicConfig(level=logging.INFO)
+logger = logging.getLogger(__name__)
+
+# --- Plants API ---
+
+@app.post("/plants")
+async def create_plant_endpoint(name: str = Form(...), location: str | None = Form(None)):
+    """Create a new plant (nickname + optional location)."""
+    name = name.strip()
+    if not name:
+        raise HTTPException(status_code=400, detail="Plant name cannot be empty")
+    if location:
+        location = location.strip()
+    try:
+        plant_id = create_plant(name=name, location=location or None)
+        plant = get_plant_by_id(plant_id)
+        return plant
+    except HTTPException:
+        raise
+    except Exception as e:
+        logger.exception("Failed to create plant")
+        raise HTTPException(status_code=500, detail="Failed to create plant")
+
+
+@app.get("/plants")
+async def list_plants():
+    """List all plants."""
+    plants = get_all_plants()
+    return {"plants": plants}
+
+
+@app.get("/plants/{plant_id}")
+async def get_plant(plant_id: int):
+    """Get a specific plant by ID."""
+    plant = get_plant_by_id(plant_id)
+    if not plant:
+        raise HTTPException(status_code=404, detail="Plant not found")
+    return plant
+
+
+@app.get("/plants/{plant_id}/scans")
+async def get_plant_scans(plant_id: int):
+    """Get all scans assigned to a plant (timeline)."""
+    plant = get_plant_by_id(plant_id)
+    if not plant:
+        raise HTTPException(status_code=404, detail="Plant not found")
+    scans = get_scans_by_plant(plant_id)
+    for scan in scans:
+        scan["image_url"] = f"/uploads/{scan['image_path']}"
+    return {"plant": plant, "scans": scans}
+
+
+# --- Scan Assignment API ---
+
+@app.post("/scans/{scan_id}/assign")
+async def assign_scan(scan_id: int, plant_id: int = Form(...)):
+    """Assign an existing scan to an existing plant."""
+    try:
+        success = assign_scan_to_plant(scan_id, plant_id)
+        if not success:
+            raise HTTPException(status_code=404, detail="Scan not found")
+        scan = get_scan_by_id(scan_id)
+        if not scan:
+            raise HTTPException(status_code=404, detail="Scan not found after assignment")
+        scan["image_url"] = f"/uploads/{scan['image_path']}"
+        return scan
+    except NotFoundError as e:
+        raise HTTPException(status_code=404, detail=str(e))
+    except HTTPException:
+        raise
+    except Exception as e:
+        logger.exception("Failed to assign scan")
+        raise HTTPException(status_code=500, detail="Failed to assign scan")
+
+
+@app.post("/scans/{scan_id}/create-and-assign")
+async def create_plant_and_assign(scan_id: int, name: str = Form(...), location: str | None = Form(None)):
+    """Create a new plant and assign the scan in one transaction."""
+    name = name.strip()
+    if not name:
+        raise HTTPException(status_code=400, detail="Plant name cannot be empty")
+    if location:
+        location = location.strip()
+    try:
+        plant_id = create_plant_and_assign_scan(scan_id, name=name, location=location or None)
+        plant = get_plant_by_id(plant_id)
+        scan = get_scan_by_id(scan_id)
+        if not scan:
+            raise HTTPException(status_code=404, detail="Scan not found after assignment")
+        scan["image_url"] = f"/uploads/{scan['image_path']}"
+        return {"plant": plant, "scan": scan}
+    except NotFoundError as e:
+        raise HTTPException(status_code=404, detail=str(e))
+    except HTTPException:
+        raise
+    except Exception as e:
+        logger.exception("Failed to create plant and assign")
+        raise HTTPException(status_code=500, detail="Failed to create plant and assign scan")
+
+
+@app.delete("/scans/{scan_id}/assign")
+async def unassign_scan_endpoint(scan_id: int):
+    """Remove plant assignment from a scan."""
+    try:
+        success = unassign_scan(scan_id)
+        if not success:
+            raise HTTPException(status_code=404, detail="Scan not found")
+        scan = get_scan_by_id(scan_id)
+        if not scan:
+            raise HTTPException(status_code=404, detail="Scan not found after unassignment")
+        scan["image_url"] = f"/uploads/{scan['image_path']}"
+        return scan
+    except HTTPException:
+        raise
+    except Exception as e:
+        logger.exception("Failed to unassign scan")
+        raise HTTPException(status_code=500, detail="Failed to unassign scan")
+
 
 # Serve uploaded images
 app.mount("/uploads", StaticFiles(directory=UPLOAD_DIR), name="uploads")
