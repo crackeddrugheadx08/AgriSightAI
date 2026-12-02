@@ -15,6 +15,7 @@ export default function MyPlants() {
   const [submitting, setSubmitting] = useState(false)
 
   const fetchPlants = async () => {
+    setError(null)
     try {
       const data = await request('/plants')
       setPlants(data.plants || [])
@@ -34,10 +35,14 @@ export default function MyPlants() {
     const trimmedName = name.trim()
     if (!trimmedName) return
     setSubmitting(true)
+    setError(null)
     try {
+      const formData = new FormData()
+      formData.set('name', trimmedName)
+      if (location.trim()) formData.set('location', location.trim())
       await request('/plants', {
         method: 'POST',
-        body: { name: trimmedName, location: location.trim() || null }
+        body: formData
       })
       setShowModal(false)
       setName('')
@@ -86,7 +91,9 @@ export default function MyPlants() {
                 {plant.location && <span className="mp-location">{plant.location}</span>}
               </div>
               <p className="mp-card-meta">
-                <span>{t('myPlants.plantCard.scansCount', { count: plant.scans_count || 0 })}</span>
+                {plant.scans_count != null && (
+                  <span>{t('myPlants.plantCard.scansCount', { count: plant.scans_count })}</span>
+                )}
                 <span>{new Date(plant.created_at).toLocaleDateString()}</span>
               </p>
               <Link to={`/my-plants/${plant.id}`} className="mp-secondary">

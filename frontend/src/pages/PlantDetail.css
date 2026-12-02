@@ -19,6 +19,18 @@
 .pd-primary:hover { background: #2d6337; text-decoration: none; }
 .pd-primary svg { width: 18px; height: 18px; }
 
+.pd-compare { margin-bottom: 24px; }
+.pd-compare > button { border: 0; cursor: pointer; }
+.pd-compare-panel { margin-top: 12px; padding: 16px; border: 1px solid #dce3d8; border-radius: 12px; background: #f8faef; }
+.pd-compare-panel > p { margin: 0 0 16px; font-weight: 650; }
+.pd-compare-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.pd-compare-scan { min-width: 0; padding: 12px; border: 1px solid #dce3d8; border-radius: 10px; background: #fff; }
+.pd-compare-scan label { display: block; font-weight: 650; }
+.pd-compare-scan select { display: block; width: 100%; min-width: 0; margin: 6px 0 12px; padding: 8px; font: inherit; color: inherit; background: #fff; border: 1px solid #9aab9d; border-radius: 6px; }
+.pd-compare-scan time { color: #657367; font-size: 13px; }
+.pd-compare-scan p { margin: 4px 0 10px; }
+.pd-compare-scan img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: #f8faef; border-radius: 8px; }
+
 /* Timeline */
 .pd-timeline { position: relative; }
 .pd-timeline::before { content: ''; position: absolute; left: 24px; top: 0; bottom: 0; width: 2px; background: #e1e8e0; }
@@ -47,6 +59,7 @@
 .pd-error { text-align: center; padding: 40px; color: #b33a3a; background: #fdf0f0; border: 1px solid #f5c6c6; border-radius: 12px; }
 
 @media (max-width: 600px) {
+  .pd-compare-grid { grid-template-columns: minmax(0, 1fr); }
   .pd-page { padding: 16px 0 40px; }
   .pd-header { flex-direction: column; align-items: flex-start; gap: 16px; }
   .pd-timeline::before { left: 16px; }

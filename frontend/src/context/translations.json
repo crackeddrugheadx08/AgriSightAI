@@ -234,7 +234,22 @@
       },
       "loading": "Loading results...",
       "unknownDescription": "No verified disease analysis is available for this record.",
-      "unknownTreatment": "No treatment recommendation is available."
+      "unknownTreatment": "No treatment recommendation is available.",
+      "plantAssignment": {
+        "title": "Plant assignment",
+        "assignedTo": "Assigned to",
+        "changePlant": "Change plant",
+        "unassign": "Unassign",
+        "assignToPlant": "Assign to plant",
+        "existingPlant": "Existing plant",
+        "selectPlant": "Select a plant",
+        "orCreateNew": "Or create a new plant",
+        "newPlantName": "Plant nickname",
+        "newPlantPlaceholder": "e.g., Cherry Tomato #1",
+        "newPlantLocation": "Location (optional)",
+        "newPlantLocationPlaceholder": "e.g., Balcony",
+        "createAndAssign": "Create and assign"
+      }
     },
     "history": {
       "title": "Scan History",
@@ -352,7 +367,18 @@
       "title": "Plant Timeline",
       "backToPlants": "Back to My Plants",
       "timelineTitle": "Scan History",
-      "noScans": "No scans assigned to this plant yet"
+      "noScans": "No scans assigned to this plant yet",
+      "noScansDescription": "Assign a scan to this plant from its Results page to start the timeline.",
+      "error": "Could not load the plant timeline.",
+      "unassignScan": "Unassign scan from plant",
+      "unassign": "Unassign",
+      "compare": {
+        "button": "Compare Scans",
+        "earlier": "Earlier scan",
+        "later": "Later scan",
+        "changed": "Prediction label changed.",
+        "unchanged": "Prediction label stayed the same."
+      }
     },
     "diseaseNames": {
       "Tomato Healthy": "Tomato Healthy",
@@ -373,7 +399,8 @@
       "back": "Back",
       "next": "Next",
       "previous": "Previous",
-      "submit": "Submit"
+      "submit": "Submit",
+      "unknown": "Unknown"
     },
     "diseaseDetails": {
       "healthy": {
@@ -709,7 +736,22 @@
       },
       "loading": "परिणाम लोड हो रहे हैं...",
       "unknownDescription": "इस रिकॉर्ड के लिए कोई सत्यापित रोग विश्लेषण उपलब्ध नहीं है।",
-      "unknownTreatment": "उपचार की कोई सिफारिश उपलब्ध नहीं है।"
+      "unknownTreatment": "उपचार की कोई सिफारिश उपलब्ध नहीं है।",
+      "plantAssignment": {
+        "title": "पौधे से जोड़ें",
+        "assignedTo": "जिस पौधे से जुड़ा है",
+        "changePlant": "पौधा बदलें",
+        "unassign": "स्कैन अलग करें",
+        "assignToPlant": "पौधे से जोड़ें",
+        "existingPlant": "मौजूदा पौधा",
+        "selectPlant": "एक पौधा चुनें",
+        "orCreateNew": "या नया पौधा बनाएं",
+        "newPlantName": "पौधे का नाम",
+        "newPlantPlaceholder": "उदाहरण: चेरी टमाटर #1",
+        "newPlantLocation": "स्थान (वैकल्पिक)",
+        "newPlantLocationPlaceholder": "उदाहरण: बालकनी",
+        "createAndAssign": "बनाएं और जोड़ें"
+      }
     },
     "history": {
       "title": "स्कैन इतिहास",
@@ -827,7 +869,18 @@
       "title": "पौधे की टाइमलाइन",
       "backToPlants": "मेरे पौधों पर वापस जाएं",
       "timelineTitle": "स्कैन इतिहास",
-      "noScans": "इस पौधे को अभी तक कोई स्कैन नहीं दिया गया"
+      "noScans": "इस पौधे को अभी तक कोई स्कैन नहीं दिया गया",
+      "noScansDescription": "टाइमलाइन शुरू करने के लिए ‘परिणाम’ पेज से किसी स्कैन को इस पौधे से जोड़ें।",
+      "error": "पौधे की टाइमलाइन लोड नहीं हो सकी।",
+      "unassignScan": "स्कैन को पौधे से अलग करें",
+      "unassign": "स्कैन अलग करें",
+      "compare": {
+        "button": "स्कैन की तुलना करें",
+        "earlier": "पहले का स्कैन",
+        "later": "बाद का स्कैन",
+        "changed": "पूर्वानुमान का लेबल बदल गया।",
+        "unchanged": "पूर्वानुमान का लेबल वही रहा।"
+      }
     },
     "diseaseNames": {
       "Tomato Healthy": "स्वस्थ टमाटर का पत्ता",
@@ -848,7 +901,8 @@
       "back": "वापस",
       "next": "आगे",
       "previous": "पिछला",
-      "submit": "जमा करें"
+      "submit": "जमा करें",
+      "unknown": "अज्ञात"
     },
     "diseaseDetails": {
       "healthy": {
@@ -1184,7 +1238,22 @@
       },
       "loading": "ಫಲಿತಾಂಶಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...",
       "unknownDescription": "ಈ ದಾಖಲೆಗೆ ಪರಿಶೀಲಿತ ರೋಗ ವಿಶ್ಲೇಷಣೆ ಲಭ್ಯವಿಲ್ಲ.",
-      "unknownTreatment": "ಚಿಕಿತ್ಸೆಯ ಶಿಫಾರಸು ಲಭ್ಯವಿಲ್ಲ."
+      "unknownTreatment": "ಚಿಕಿತ್ಸೆಯ ಶಿಫಾರಸು ಲಭ್ಯವಿಲ್ಲ.",
+      "plantAssignment": {
+        "title": "ಸ್ಕ್ಯಾನ್‌ ಜೋಡಣೆ",
+        "assignedTo": "ಜೋಡಿಸಿದ ಸಸ್ಯ",
+        "changePlant": "ಸಸ್ಯ ಬದಲಿಸಿ",
+        "unassign": "ಸ್ಕ್ಯಾನ್ ಬೇರ್ಪಡಿಸಿ",
+        "assignToPlant": "ಸಸ್ಯಕ್ಕೆ ಜೋಡಿಸಿ",
+        "existingPlant": "ಈಗಾಗಲೇ ಇರುವ ಸಸ್ಯ",
+        "selectPlant": "ಸಸ್ಯವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+        "orCreateNew": "ಅಥವಾ ಹೊಸ ಸಸ್ಯವನ್ನು ಸೇರಿಸಿ",
+        "newPlantName": "ಸಸ್ಯದ ಹೆಸರು",
+        "newPlantPlaceholder": "ಉದಾ: ಚೆರೀ ಟೊಮ್ಯಾಟೊ #1",
+        "newPlantLocation": "ಸ್ಥಳ (ಐಚ್ಛಿಕ)",
+        "newPlantLocationPlaceholder": "ಉದಾ: ಬಾಲ್ಕನಿ",
+        "createAndAssign": "ಸೇರಿಸಿ ಮತ್ತು ಜೋಡಿಸಿ"
+      }
     },
     "history": {
       "title": "ಸ್ಕ್ಯಾನ್ ಇತಿಹಾಸ",
@@ -1302,7 +1371,18 @@
       "title": "ಸಸ್ಯದ ಟೈಮ್‌ಲೈನ್",
       "backToPlants": "ನನ್ನ ಸಸ್ಯಗಳಿಗೆ ಹಿಂದಿರುಗಿ",
       "timelineTitle": "ಸ್ಕ್ಯಾನ್ ಇತಿಹಾಸ",
-      "noScans": "ಈ ಸಸ್ಯಕ್ಕೆ ಇನ್ನೂ ಯಾವುದೇ ಸ್ಕ್ಯಾನ್‌ಗಳನ್ನು ಜೋಡಿಸಲಾಗಿಲ್ಲ"
+      "noScans": "ಈ ಸಸ್ಯಕ್ಕೆ ಇನ್ನೂ ಯಾವುದೇ ಸ್ಕ್ಯಾನ್‌ಗಳನ್ನು ಜೋಡಿಸಲಾಗಿಲ್ಲ",
+      "noScansDescription": "ಟೈಮ್‌ಲೈನ್ ಪ್ರಾರಂಭಿಸಲು ಫಲಿತಾಂಶಗಳ ಪುಟದಿಂದ ಸ್ಕ್ಯಾನ್ ಅನ್ನು ಈ ಸಸ್ಯಕ್ಕೆ ಜೋಡಿಸಿ.",
+      "error": "ಸಸ್ಯದ ಟೈಮ್‌ಲೈನ್ ಲೋಡ್ ಆಗಲಿಲ್ಲ.",
+      "unassignScan": "ಸಸ್ಯದಿಂದ ಸ್ಕ್ಯಾನ್ ಬೇರ್ಪಡಿಸಿ",
+      "unassign": "ಸ್ಕ್ಯಾನ್ ಬೇರ್ಪಡಿಸಿ",
+      "compare": {
+        "button": "ಸ್ಕ್ಯಾನ್‌ಗಳನ್ನು ಹೋಲಿಸಿ",
+        "earlier": "ಹಿಂದಿನ ಸ್ಕ್ಯಾನ್",
+        "later": "ನಂತರದ ಸ್ಕ್ಯಾನ್",
+        "changed": "ಮುನ್ಸೂಚನೆಯ ಲೇಬಲ್ ಬದಲಾಗಿದೆ.",
+        "unchanged": "ಮುನ್ಸೂಚನೆಯ ಲೇಬಲ್ ಹಾಗೆಯೇ ಇದೆ."
+      }
     },
     "common": {
       "loading": "ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...",
@@ -1318,7 +1398,8 @@
       "back": "ಹಿಂದಕ್ಕೆ",
       "next": "ಮುಂದೆ",
       "previous": "ಹಿಂದಿನ",
-      "submit": "ಸಲ್ಲಿಸಿ"
+      "submit": "ಸಲ್ಲಿಸಿ",
+      "unknown": "ತಿಳಿದಿಲ್ಲ"
     },
     "diseaseNames": {
       "Tomato Healthy": "ಆರೋಗ್ಯಕರ ಟೊಮ್ಯಾಟೊ ಎಲೆ",

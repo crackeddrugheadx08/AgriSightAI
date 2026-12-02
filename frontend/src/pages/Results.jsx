@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react'
 import { useParams, Link, useLocation } from 'react-router-dom'
-import { request, normalizeScan, imageUrl } from '../api'
+import { request, normalizeScan, imageUrl, scanConfidenceText } from '../api'
 import AskAgriSight from './AskAgriSight'
 import { useLanguage } from '../context/LanguageContext'
 
@@ -74,7 +74,7 @@ const Results = () => {
       if (data && data.plant_id !== undefined) {
         setScan(prev => prev ? { ...prev, plant_id: data.plant_id } : null)
         // Find the plant name from the plants list we already fetched
-        const selectedPlant = plants.find(p => p.id === plantId)
+        const selectedPlant = plants.find(p => p.id === data.plant_id)
         if (selectedPlant) {
           setAssignedPlantName(selectedPlant.name)
         } else {
@@ -195,7 +195,7 @@ const Results = () => {
     }
 
     const badgeLabel = isHealthy ? t('results.resultCard.badge.healthy') : t('results.resultCard.badge.disease')
-    const confidenceText = t('results.resultCard.confidence.value', { confidence: scan.confidence.toFixed(2) })
+    const confidenceText = scanConfidenceText(scan, t)
     const indicatorText = t('results.resultCard.confidence.indicator')
 
     return `${t('results.title')}. ${badgeLabel} ${diseaseName}. ${t('results.resultCard.confidence.label')}: ${confidenceText}. ${indicatorText}.`
@@ -415,7 +415,7 @@ const Results = () => {
             <div className="confidence-section">
               <div className="confidence-header">
                 <span className="confidence-label">{t('results.resultCard.confidence.label')}</span>
-                <span className="confidence-value">{scan.demo_mode ? t('results.resultCard.confidence.notAvailable') : t('results.resultCard.confidence.value', { confidence: confidence.toFixed(2) })}</span>
+                <span className="confidence-value">{scanConfidenceText(scan, t)}</span>
               </div>
               <div className="confidence-bar-container">
                 <div

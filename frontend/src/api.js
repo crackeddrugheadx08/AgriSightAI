@@ -22,10 +22,22 @@ export async function request(path, options = {}) {
   } finally { clearTimeout(timer) }
 }
 
+function isDemoScan(scan) {
+  return scan.demo_mode === true || scan.demo_mode === 1 || scan.demo_mode === 'true' || /demo mode/i.test(scan.disease_name || '')
+}
+
+export function scanConfidenceText(scan, t) {
+  const confidence = Number(scan.confidence)
+  if (isDemoScan(scan) || scan.confidence == null || !Number.isFinite(confidence)) {
+    return t('results.resultCard.confidence.notAvailable')
+  }
+  return t('results.resultCard.confidence.value', { confidence: confidence.toFixed(2) })
+}
+
 export function normalizeScan(value) {
   const scan = value?.scan || value
   if (!scan || typeof scan !== 'object' || Array.isArray(scan)) throw new Error('The backend returned an invalid scan record.')
-  const demo = scan.demo_mode === true || scan.demo_mode === 1 || scan.demo_mode === 'true' || /demo mode/i.test(scan.disease_name || '')
+  const demo = isDemoScan(scan)
   const confidence = Number(scan.confidence)
   if (!demo && (!scan.disease_name || scan.confidence == null || !Number.isFinite(confidence) || confidence < 0 || confidence > 100)) {
     throw new Error('The backend returned an incomplete prediction. Expected disease_name and confidence from 0 to 100.')

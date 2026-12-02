@@ -48,6 +48,8 @@ app.mount("/api", backend_api)
 @app.get("/detection", include_in_schema=False)
 @app.get("/history", include_in_schema=False)
 @app.get("/results/{scan_id}", include_in_schema=False)
+@app.get("/my-plants", include_in_schema=False)
+@app.get("/my-plants/{plant_id}", include_in_schema=False)
 async def website():
     return FileResponse(
         INDEX_FILE,

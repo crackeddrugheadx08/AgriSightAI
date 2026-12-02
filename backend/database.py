@@ -137,9 +137,12 @@ def get_all_plants() -> List[Dict]:
     cursor = conn.cursor()
 
     cursor.execute("""
-        SELECT id, name, location, created_at
+        SELECT plants.id, plants.name, plants.location, plants.created_at,
+               COUNT(scans.id) AS scans_count
         FROM plants
-        ORDER BY created_at DESC
+        LEFT JOIN scans ON scans.plant_id = plants.id
+        GROUP BY plants.id
+        ORDER BY plants.created_at DESC, plants.id DESC
     """)
 
     rows = cursor.fetchall()
@@ -253,7 +256,7 @@ def get_scans_by_plant(plant_id: int) -> List[Dict]:
         SELECT id, image_path, disease_name, confidence, created_at, plant_id
         FROM scans
         WHERE plant_id = ?
-        ORDER BY created_at DESC
+        ORDER BY created_at DESC, id DESC
     """, (plant_id,))
 
     rows = cursor.fetchall()

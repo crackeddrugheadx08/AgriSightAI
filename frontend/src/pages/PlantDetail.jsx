@@ -1,12 +1,65 @@
 import React, { useEffect, useState } from 'react'
 import { useParams, Link } from 'react-router-dom'
-import { request } from '../api'
+import { imageUrl, request, scanConfidenceText } from '../api'
 import { useLanguage } from '../context/LanguageContext'
 import './PlantDetail.css'
 
+function ScanComparison({ scans }) {
+  const { t, language, getDiseaseDisplayName } = useLanguage()
+  const [open, setOpen] = useState(false)
+  const [selectedIds, setSelectedIds] = useState([])
+  const selected = scans.filter(scan => selectedIds.includes(scan.id))
+  // The timeline is newest first. Display the chosen pair oldest first.
+  const [earlier, later] = (selected.length === 2 ? selected : scans.slice(0, 2)).reverse()
+  const predictionChanged = earlier.disease_name !== later.disease_name
+  const formatDate = scan => new Date(scan.created_at).toLocaleString(language)
+
+  return (
+    <div className="pd-compare">
+      <button
+        type="button"
+        className="pd-primary"
+        aria-expanded={open}
+        onClick={() => setOpen(value => !value)}
+      >
+        {t('plantDetail.compare.button')}
+      </button>
+      {open && (
+        <div className="pd-compare-panel">
+          <p role="status">{t(predictionChanged ? 'plantDetail.compare.changed' : 'plantDetail.compare.unchanged')}</p>
+          <div className="pd-compare-grid">
+            {[[earlier, later, 'earlier'], [later, earlier, 'later']].map(([scan, other, slot]) => (
+              <div key={slot} className="pd-compare-scan">
+                <label>
+                  {t(`plantDetail.compare.${slot}`)}
+                  <select value={scan.id} onChange={e => setSelectedIds([Number(e.target.value), other.id])}>
+                    {scans.filter(option => option.id !== other.id).map(option => (
+                      <option key={option.id} value={option.id}>
+                        {formatDate(option)} · {getDiseaseDisplayName(option.disease_name)}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                <time dateTime={scan.created_at}>{formatDate(scan)}</time>
+                <p>{getDiseaseDisplayName(scan.disease_name)}</p>
+                {imageUrl(scan) && (
+                  <img
+                    src={imageUrl(scan)}
+                    alt={t('results.resultCard.imageAlt', { disease: getDiseaseDisplayName(scan.disease_name) })}
+                  />
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+    </div>
+  )
+}
+
 export default function PlantDetail() {
   const { plantId } = useParams()
-  const { t } = useLanguage()
+  const { t, getDiseaseDisplayName } = useLanguage()
   const [plant, setPlant] = useState(null)
   const [scans, setScans] = useState([])
   const [loading, setLoading] = useState(true)
@@ -60,6 +113,8 @@ export default function PlantDetail() {
         </div>
       </header>
 
+      {scans.length >= 2 && <ScanComparison key={plant.id} scans={scans} />}
+
       {scans.length === 0 ? (
         <div className="pd-empty">
           <div className="pd-empty-icon" aria-hidden="true">
@@ -74,7 +129,7 @@ export default function PlantDetail() {
           <h2>{t('plantDetail.noScans')}</h2>
           <p>{t('plantDetail.noScansDescription')}</p>
           <Link to="/detection" className="pd-primary">
-            {t('plantDetail.analyzeLeaf')}
+            {t('dashboard.analyzeLeaf')}
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <line x1="5" y1="12" x2="19" y2="12" />
               <polyline points="12 5 19 12 12 19" />
@@ -82,7 +137,7 @@ export default function PlantDetail() {
           </Link>
         </div>
       ) : (
-        <div className="pd-timeline" role="list" aria-label={t('plantDetail.timeline')}>
+        <div className="pd-timeline" role="list" aria-label={t('plantDetail.timelineTitle')}>
           {scans.map(scan => (
             <article key={scan.id} className="pd-timeline-item" role="listitem">
               <div className="pd-timeline-marker" aria-hidden="true">
@@ -92,21 +147,21 @@ export default function PlantDetail() {
                 <div className="pd-scan-header">
                   <div className="pd-scan-disease">
                     <span className={`pd-badge pd-badge-${scan.disease_name?.toLowerCase().replace(' ', '-') || 'healthy'}`}>
-                      {t(`diseases.${scan.disease_name?.toLowerCase().replace(' ', '_')}`) || scan.disease_name}
+                      {getDiseaseDisplayName(scan.disease_name)}
                     </span>
                   </div>
                   <div className="pd-scan-meta">
                     <span className="pd-confidence">
-                      {scan.confidence !== null ? `${Math.round(scan.confidence * 100)}%` : t('common.unknown')}
+                      {t('results.resultCard.confidence.label')}{' · '}{scanConfidenceText(scan, t)}
                     </span>
                     <time dateTime={scan.created_at}>
                       {new Date(scan.created_at).toLocaleString()}
                     </time>
                   </div>
                 </div>
-                {scan.image_path && (
+                {(scan.image_url || scan.image_path) && (
                   <img
-                    src={`/uploads/${scan.image_path}`}
+                    src={imageUrl(scan)}
                     alt={`${scan.disease_name} - ${new Date(scan.created_at).toLocaleDateString()}`}
                     className="pd-scan-image"
                     loading="lazy"
