@@ -1,0 +1,89 @@
+{
+  "official": {
+    "umn-growing": {
+      "title": "Growing tomatoes in home gardens",
+      "publisher": "University of Minnesota Extension",
+      "region": "Minnesota, USA",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-tomatoes",
+      "kind": "care",
+      "summary": "Give tomatoes full sun and water at the base to keep the leaves dry. Check the plant for new spots or wilting."
+    },
+    "uc-growing": {
+      "title": "Cultural tips for growing tomato",
+      "publisher": "University of California Statewide IPM Program",
+      "region": "California, USA",
+      "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-tomato/",
+      "kind": "care",
+      "summary": "Grow tomatoes in a sunny spot with soil that drains well. Avoid places where lawn sprinklers regularly wet the plants."
+    },
+    "umn-early": {
+      "title": "Early blight in tomato and potato",
+      "publisher": "University of Minnesota Extension",
+      "region": "Minnesota, USA",
+      "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato",
+      "kind": "management",
+      "summary": "Early blight often starts as small dark spots on the oldest leaves near the soil. Larger brown spots may develop rings and yellow surrounding tissue. Mulch the soil and water at the base to reduce splash and leaf wetness. Stake plants and allow room between them for airflow."
+    },
+    "umn-late": {
+      "title": "Late blight of tomato and potato",
+      "publisher": "University of Minnesota Extension",
+      "region": "Minnesota, USA",
+      "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/late-blight",
+      "kind": "management",
+      "summary": "Look for large, dark, wet-looking patches on leaves and stems. If you suspect late blight, contact a local agricultural advisor promptly for confirmation and management guidance."
+    },
+    "uc-late": {
+      "title": "Late blight management guidelines for tomato",
+      "publisher": "University of California Statewide IPM Program",
+      "region": "California, USA",
+      "url": "https://ipm.ucanr.edu/agriculture/tomato/late-blight/",
+      "kind": "management",
+      "summary": "Check suspect plants for small water-soaked spots that expand into dark blotches. Avoid overhead watering where possible."
+    },
+    "uvm-diagnostic-photos": {
+      "title": "Plant Diagnostic Clinic: Photos for diagnosis",
+      "publisher": "University of Vermont Extension",
+      "region": "Vermont, USA",
+      "url": "https://www.uvm.edu/extension/plant-diagnostic-clinic",
+      "kind": "reference",
+      "summary": "For a diagnostic expert, photograph the whole plant, the surrounding growing area, and close views of the affected parts. If possible, document both healthy and affected tissue before collecting a sample. Photos can support an initial evaluation; an expert may need a physical sample to confirm the diagnosis."
+    }
+  },
+  "by_prediction": {
+    "Tomato Healthy": [
+      "umn-growing",
+      "uc-growing"
+    ],
+    "Tomato Early Blight": [
+      "umn-early",
+      "umn-growing"
+    ],
+    "Tomato Late Blight": [
+      "umn-late",
+      "uc-late"
+    ]
+  },
+  "photo_topic": {
+    "source_ids": ["uvm-diagnostic-photos"],
+    "subjects": ["photo", "picture", "image", "फ़ोटो", "फोटो", "तस्वीर", "चित्र", "ಫೋಟೋ", "ಚಿತ್ರ"],
+    "intents": [
+      "what", "which", "how", "take", "capture", "send", "share", "expert", "diagnos",
+      "कौन", "कैस", "खींच", "लूँ", "लूं", "लेना", "भेज", "विशेषज्ञ",
+      "ಯಾವ", "ಹೇಗೆ", "ತೆಗೆ", "ತೆಗೆಯ", "ಕಳುಹಿ", "ತಜ್ಞ"
+    ]
+  },
+  "community": {
+    "Tomato Early Blight": [
+      {
+        "title": "Early Blight? (r/tomatoes)",
+        "url": "https://www.reddit.com/r/tomatoes/comments/1th67ni/early_blight/"
+      }
+    ],
+    "Tomato Late Blight": [
+      {
+        "title": "Is this blight? Help! (r/tomatoes)",
+        "url": "https://www.reddit.com/r/tomatoes/comments/1vaf6ln/is_this_blight_help/"
+      }
+    ]
+  }
+}

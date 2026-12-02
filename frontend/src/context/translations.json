@@ -307,6 +307,47 @@
         "viewTimeline": "View Timeline"
       }
     },
+    "ask": {
+      "title": "Ask AgriSight AI",
+      "starterCheck": "What should I check on the plant?",
+      "starterCare": "What can I do now?",
+      "question": "Your question",
+      "privacy": "Your question is sent to Gemini. Leave out names, addresses, phone numbers, and other personal details.",
+      "send": "Ask",
+      "copy": "Copy for an expert",
+      "copied": "Copied for an expert.",
+      "copyFailed": "Could not copy. Check your browser’s clipboard permissions.",
+      "expertText": "Scan date: {date}\nPredicted label: {prediction}\nQuestion: {question}",
+      "advice": "Answer from selected sources",
+      "preliminary": "The saved prediction is preliminary. Check local guidance before acting.",
+      "sources": "Official sources from the catalog",
+      "management": "Official management links from the catalog",
+      "community": "Optional community discussion (Reddit, unverified)",
+      "noLocalGuidance": "No verified local treatment guidance is available for this question. Review the official links or copy your question for a local expert.",
+      "notCovered": "The selected official sources don’t cover this question. Copy it to ask an expert.",
+      "unavailable": "Gemini is unavailable. You can try again or use the official links below.",
+      "requestFailed": "An answer wasn’t returned. Try again or see the selected official links below.",
+      "retry": "Try again",
+      "general": "General AI guidance",
+      "needsLocation": "Which country and state or region are you growing in? I need that to check for verified local pesticide guidance.",
+      "country": "Country",
+      "region": "State or region",
+      "checkLocation": "Check local guidance",
+      "expertReply": "Reply: {reply}",
+      "expertLocation": "Growing region: {region}, {country}",
+      "missingKey": "Ask is not configured. Set the Gemini key on the server or use the catalog links below.",
+      "quota": "Gemini has reached its request limit. Wait a moment and try again, or use the catalog links.",
+      "timeout": "Gemini took too long to respond. Try again or use the catalog links.",
+      "invalidOutput": "Gemini returned a reply the app could not use. Try again or use the catalog links.",
+      "invalidCitation": "The reply referenced a source the app could not verify. Try again or use the catalog links.",
+      "requestId": "Request reference: {id}",
+      "retrieved": "Retrieved sources",
+      "leads": "Purchase leads · check the label with the seller",
+      "match": "The Indian label lists {formulation} for {prediction}. This is a national label match for the suspected condition in {region}. Confirm the diagnosis and any local restrictions with an adviser before buying.",
+      "noMatch": "The reviewed label records contained no verified product for this crop, problem and region. Ask a local extension adviser to check current registrations.",
+      "searchOffline": "The official label could not be verified online. Retry or contact a local adviser.",
+      "researchOffline": "Live research was unavailable. General guidance and saved catalog sources may still be available."
+    },
     "plantDetail": {
       "title": "Plant Timeline",
       "backToPlants": "Back to My Plants",
@@ -379,9 +420,7 @@
           "Contaminated seeds or transplants"
         ],
         "treatment": [
-          "Remove and destroy infected leaves immediately",
-          "Apply copper-based fungicide or chlorothalonil",
-          "Use neem oil as organic alternative",
+          "Confirm the diagnosis with a local agricultural adviser. Ask AgriSight can check product labels for your region.",
           "Improve air circulation around plants",
           "Water at soil level, not on leaves",
           "Apply mulch to prevent soil splash"
@@ -415,9 +454,7 @@
           "Wind-borne spores traveling long distances"
         ],
         "treatment": [
-          "IMMEDIATELY remove and destroy severely infected plants",
-          "Apply fungicides with chlorothalonil, mancozeb, or copper",
-          "Organic: copper-based fungicides (limited effectiveness)",
+          "Confirm the diagnosis with a local agricultural adviser. Ask AgriSight can check product labels for your region.",
           "Do not compost infected plants - bag and dispose",
           "Disinfect tools after handling infected plants"
         ],
@@ -427,7 +464,6 @@
           "Ensure excellent air circulation",
           "Remove volunteer potato/tomato plants",
           "Monitor weather - act fast during cool, wet periods",
-          "Apply preventive fungicides before symptoms appear",
           "Do not save seeds from infected plants"
         ]
       }
@@ -746,6 +782,47 @@
         "viewTimeline": "टाइमलाइन देखें"
       }
     },
+    "ask": {
+      "title": "AgriSight AI से पूछें",
+      "starterCheck": "मुझे पौधे पर क्या देखना चाहिए?",
+      "starterCare": "मैं अभी क्या कर सकता हूँ?",
+      "question": "आपका सवाल",
+      "privacy": "आपका सवाल Gemini को भेजा जाता है। नाम, पता, फ़ोन नंबर और अन्य निजी जानकारी शामिल न करें।",
+      "send": "पूछें",
+      "copy": "विशेषज्ञ के लिए कॉपी करें",
+      "copied": "विशेषज्ञ के लिए कॉपी हो गया।",
+      "copyFailed": "कॉपी नहीं हो सका। ब्राउज़र की क्लिपबोर्ड अनुमति जाँचें।",
+      "expertText": "स्कैन की तारीख: {date}\nअनुमानित लेबल: {prediction}\nसवाल: {question}",
+      "advice": "चुने गए स्रोतों पर आधारित जवाब",
+      "preliminary": "सहेजा गया पूर्वानुमान प्रारंभिक है। कोई कदम उठाने से पहले स्थानीय मार्गदर्शन देखें।",
+      "sources": "कैटलॉग के आधिकारिक स्रोत",
+      "management": "कैटलॉग के आधिकारिक प्रबंधन लिंक",
+      "community": "समुदाय की वैकल्पिक चर्चा (Reddit, असत्यापित)",
+      "noLocalGuidance": "इस सवाल पर स्थानीय उपचार का सत्यापित मार्गदर्शन उपलब्ध नहीं है। आधिकारिक लिंक देखें या स्थानीय विशेषज्ञ के लिए सवाल कॉपी करें।",
+      "notCovered": "चुने गए आधिकारिक स्रोतों में इस सवाल का जवाब नहीं है। विशेषज्ञ से पूछने के लिए इसे कॉपी करें।",
+      "unavailable": "Gemini अभी उपलब्ध नहीं है। फिर से कोशिश करें या नीचे दिए गए आधिकारिक लिंक देखें।",
+      "requestFailed": "जवाब नहीं मिला। फिर से कोशिश करें या नीचे चुने गए आधिकारिक लिंक देखें।",
+      "retry": "फिर से कोशिश करें",
+      "general": "सामान्य AI मार्गदर्शन",
+      "needsLocation": "आप किस देश और राज्य या क्षेत्र में उगा रहे हैं? कीटनाशक पर सत्यापित स्थानीय मार्गदर्शन देखने के लिए यह जानकारी चाहिए।",
+      "country": "देश",
+      "region": "राज्य या क्षेत्र",
+      "checkLocation": "स्थानीय मार्गदर्शन देखें",
+      "expertReply": "जवाब: {reply}",
+      "expertLocation": "उगाने का क्षेत्र: {region}, {country}",
+      "missingKey": "Ask कॉन्फ़िगर नहीं है। सर्वर पर Gemini कुंजी सेट करें या नीचे दिए गए कैटलॉग लिंक देखें।",
+      "quota": "Gemini की अनुरोध सीमा पूरी हो गई है। कुछ देर बाद फिर से कोशिश करें या कैटलॉग लिंक देखें।",
+      "timeout": "Gemini को जवाब देने में बहुत समय लगा। फिर से कोशिश करें या कैटलॉग लिंक देखें।",
+      "invalidOutput": "Gemini का जवाब ऐप इस्तेमाल नहीं कर सका। फिर से कोशिश करें या कैटलॉग लिंक देखें।",
+      "invalidCitation": "जवाब में दिए गए स्रोत की पुष्टि नहीं हो सकी। फिर से कोशिश करें या कैटलॉग लिंक देखें।",
+      "requestId": "अनुरोध संदर्भ: {id}",
+      "retrieved": "अभी प्राप्त स्रोत",
+      "leads": "खरीद के संभावित विकल्प · विक्रेता से लेबल की जाँच करें",
+      "match": "भारत के आधिकारिक लेबल में {prediction} के लिए {formulation} दर्ज है। {region} में खरीदने से पहले विशेषज्ञ से निदान और स्थानीय प्रतिबंधों की पुष्टि करें।",
+      "noMatch": "जाँचे गए लेबलों में इस फसल, समस्या और क्षेत्र के लिए सत्यापित उत्पाद नहीं मिला। स्थानीय कृषि विशेषज्ञ से वर्तमान पंजीकरण जाँचें।",
+      "searchOffline": "आधिकारिक लेबल की ऑनलाइन पुष्टि नहीं हो सकी। फिर प्रयास करें या स्थानीय विशेषज्ञ से संपर्क करें।",
+      "researchOffline": "ऑनलाइन खोज उपलब्ध नहीं थी। सामान्य सलाह और सूचीबद्ध स्रोत देख सकते हैं।"
+    },
     "plantDetail": {
       "title": "पौधे की टाइमलाइन",
       "backToPlants": "मेरे पौधों पर वापस जाएं",
@@ -818,9 +895,7 @@
           "संक्रमित बीज या रोपाई के पौधे"
         ],
         "treatment": [
-          "संक्रमित पत्तों को तुरंत हटाकर नष्ट करें",
-          "ताँबा-आधारित कवकनाशी या क्लोरोथालोनिल लगाएँ",
-          "जैविक विकल्प के रूप में नीम तेल का उपयोग करें",
+          "स्थानीय कृषि विशेषज्ञ से निदान की पुष्टि करें। अपने क्षेत्र के उत्पाद लेबल जाँचने के लिए AgriSight से पूछें।",
           "पौधों के आसपास हवा का संचार सुधारें",
           "पत्तों के बजाय मिट्टी के स्तर पर पानी दें",
           "मिट्टी के छींटे रोकने के लिए मल्च लगाएँ"
@@ -854,9 +929,7 @@
           "हवा के साथ दूर तक जाने वाले बीजाणु"
         ],
         "treatment": [
-          "गंभीर रूप से संक्रमित पौधों को तुरंत हटाकर नष्ट करें",
-          "क्लोरोथालोनिल, मैंकोज़ेब या ताँबा वाले कवकनाशी लगाएँ",
-          "जैविक विकल्प: ताँबा-आधारित कवकनाशी (सीमित प्रभाव)",
+          "स्थानीय कृषि विशेषज्ञ से निदान की पुष्टि करें। अपने क्षेत्र के उत्पाद लेबल जाँचने के लिए AgriSight से पूछें।",
           "संक्रमित पौधों की खाद न बनाएँ; थैले में डालकर निपटाएँ",
           "संक्रमित पौधों को छूने के बाद औज़ारों को कीटाणुरहित करें"
         ],
@@ -866,7 +939,6 @@
           "हवा का अच्छा संचार सुनिश्चित करें",
           "अपने आप उगे आलू और टमाटर के पौधे हटाएँ",
           "मौसम पर नज़र रखें; ठंडे, गीले दौर में जल्दी कदम उठाएँ",
-          "लक्षण आने से पहले निवारक कवकनाशी लगाएँ",
           "संक्रमित पौधों से बीज न बचाएँ"
         ]
       }
@@ -1185,6 +1257,47 @@
         "viewTimeline": "ಟೈಮ್‌ಲೈನ್ ನೋಡಿ"
       }
     },
+    "ask": {
+      "title": "AgriSight AI ಅನ್ನು ಕೇಳಿ",
+      "starterCheck": "ಗಿಡದಲ್ಲಿ ಏನನ್ನು ಗಮನಿಸಬೇಕು?",
+      "starterCare": "ಈಗ ನಾನು ಏನು ಮಾಡಬಹುದು?",
+      "question": "ನಿಮ್ಮ ಪ್ರಶ್ನೆ",
+      "privacy": "ನಿಮ್ಮ ಪ್ರಶ್ನೆಯನ್ನು Geminiಗೆ ಕಳುಹಿಸಲಾಗುತ್ತದೆ. ಹೆಸರು, ವಿಳಾಸ, ಫೋನ್ ಸಂಖ್ಯೆ ಮತ್ತು ಇತರ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಯನ್ನು ಸೇರಿಸಬೇಡಿ.",
+      "send": "ಕೇಳಿ",
+      "copy": "ತಜ್ಞರಿಗಾಗಿ ನಕಲಿಸಿ",
+      "copied": "ತಜ್ಞರಿಗಾಗಿ ನಕಲಿಸಲಾಗಿದೆ.",
+      "copyFailed": "ನಕಲಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಬ್ರೌಸರ್‌ನ ಕ್ಲಿಪ್‌ಬೋರ್ಡ್ ಅನುಮತಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "expertText": "ಸ್ಕ್ಯಾನ್ ದಿನಾಂಕ: {date}\nಮುನ್ಸೂಚನೆಯ ಲೇಬಲ್: {prediction}\nಪ್ರಶ್ನೆ: {question}",
+      "advice": "ಆಯ್ದ ಮೂಲಗಳನ್ನು ಆಧರಿಸಿದ ಉತ್ತರ",
+      "preliminary": "ಉಳಿಸಿದ ಮುನ್ಸೂಚನೆ ಪ್ರಾಥಮಿಕವಾಗಿದೆ. ಕ್ರಮ ಕೈಗೊಳ್ಳುವ ಮೊದಲು ಸ್ಥಳೀಯ ಮಾರ್ಗದರ್ಶನ ನೋಡಿ.",
+      "sources": "ಕ್ಯಾಟಲಾಗ್‌ನ ಅಧಿಕೃತ ಮೂಲಗಳು",
+      "management": "ಕ್ಯಾಟಲಾಗ್‌ನ ಅಧಿಕೃತ ನಿರ್ವಹಣಾ ಕೊಂಡಿಗಳು",
+      "community": "ಐಚ್ಛಿಕ ಸಮುದಾಯ ಚರ್ಚೆ (Reddit, ಪರಿಶೀಲಿಸಿಲ್ಲ)",
+      "noLocalGuidance": "ಈ ಪ್ರಶ್ನೆಗೆ ಸ್ಥಳೀಯ ಚಿಕಿತ್ಸೆಯ ಪರಿಶೀಲಿತ ಮಾರ್ಗದರ್ಶನ ಲಭ್ಯವಿಲ್ಲ. ಅಧಿಕೃತ ಕೊಂಡಿಗಳನ್ನು ನೋಡಿ ಅಥವಾ ಸ್ಥಳೀಯ ತಜ್ಞರಿಗಾಗಿ ಪ್ರಶ್ನೆಯನ್ನು ನಕಲಿಸಿ.",
+      "notCovered": "ಆಯ್ದ ಅಧಿಕೃತ ಮೂಲಗಳಲ್ಲಿ ಈ ಪ್ರಶ್ನೆಗೆ ಉತ್ತರವಿಲ್ಲ. ತಜ್ಞರನ್ನು ಕೇಳಲು ಪ್ರಶ್ನೆಯನ್ನು ನಕಲಿಸಿ.",
+      "unavailable": "Gemini ಈಗ ಲಭ್ಯವಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ ಕೆಳಗಿನ ಅಧಿಕೃತ ಕೊಂಡಿಗಳನ್ನು ನೋಡಿ.",
+      "requestFailed": "ಉತ್ತರ ಸಿಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ ಕೆಳಗಿನ ಆಯ್ದ ಅಧಿಕೃತ ಕೊಂಡಿಗಳನ್ನು ನೋಡಿ.",
+      "retry": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+      "general": "ಸಾಮಾನ್ಯ AI ಮಾರ್ಗದರ್ಶನ",
+      "needsLocation": "ನೀವು ಯಾವ ದೇಶ ಮತ್ತು ರಾಜ್ಯ ಅಥವಾ ಪ್ರದೇಶದಲ್ಲಿ ಬೆಳೆಯುತ್ತಿದ್ದೀರಿ? ಕೀಟನಾಶಕದ ಕುರಿತು ಪರಿಶೀಲಿತ ಸ್ಥಳೀಯ ಮಾರ್ಗದರ್ಶನವನ್ನು ನೋಡಲು ಈ ಮಾಹಿತಿ ಬೇಕು.",
+      "country": "ದೇಶ",
+      "region": "ರಾಜ್ಯ ಅಥವಾ ಪ್ರದೇಶ",
+      "checkLocation": "ಸ್ಥಳೀಯ ಮಾರ್ಗದರ್ಶನ ನೋಡಿ",
+      "expertReply": "ಉತ್ತರ: {reply}",
+      "expertLocation": "ಬೆಳೆಯುವ ಪ್ರದೇಶ: {region}, {country}",
+      "missingKey": "Ask ಅನ್ನು ಹೊಂದಿಸಲಾಗಿಲ್ಲ. ಸರ್ವರ್‌ನಲ್ಲಿ Gemini ಕೀಲಿಯನ್ನು ಹೊಂದಿಸಿ ಅಥವಾ ಕೆಳಗಿನ ಕ್ಯಾಟಲಾಗ್ ಕೊಂಡಿಗಳನ್ನು ನೋಡಿ.",
+      "quota": "Gemini ವಿನಂತಿಗಳ ಮಿತಿಯನ್ನು ತಲುಪಿದೆ. ಸ್ವಲ್ಪ ಸಮಯದ ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ ಕ್ಯಾಟಲಾಗ್ ಕೊಂಡಿಗಳನ್ನು ನೋಡಿ.",
+      "timeout": "Gemini ಉತ್ತರಿಸಲು ಹೆಚ್ಚು ಸಮಯ ತೆಗೆದುಕೊಂಡಿತು. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ ಕ್ಯಾಟಲಾಗ್ ಕೊಂಡಿಗಳನ್ನು ನೋಡಿ.",
+      "invalidOutput": "Gemini ನೀಡಿದ ಉತ್ತರವನ್ನು ಬಳಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ ಕ್ಯಾಟಲಾಗ್ ಕೊಂಡಿಗಳನ್ನು ನೋಡಿ.",
+      "invalidCitation": "ಉತ್ತರದಲ್ಲಿ ತಿಳಿಸಿದ ಮೂಲವನ್ನು ಪರಿಶೀಲಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ ಕ್ಯಾಟಲಾಗ್ ಕೊಂಡಿಗಳನ್ನು ನೋಡಿ.",
+      "requestId": "ವಿನಂತಿಯ ಉಲ್ಲೇಖ: {id}",
+      "retrieved": "ಈಗ ಪಡೆದ ಮೂಲಗಳು",
+      "leads": "ಖರೀದಿಗೆ ಸುಳಿವುಗಳು · ಮಾರಾಟಗಾರರ ಬಳಿ ಲೇಬಲ್ ಪರಿಶೀಲಿಸಿ",
+      "match": "ಭಾರತದ ಅಧಿಕೃತ ಲೇಬಲ್‌ನಲ್ಲಿ {prediction} ಗೆ {formulation} ದಾಖಲಾಗಿದೆ. {region} ನಲ್ಲಿ ಖರೀದಿಸುವ ಮೊದಲು ರೋಗನಿರ್ಣಯ ಮತ್ತು ಸ್ಥಳೀಯ ನಿರ್ಬಂಧಗಳನ್ನು ತಜ್ಞರಿಂದ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+      "noMatch": "ಪರಿಶೀಲಿಸಿದ ಲೇಬಲ್‌ಗಳಲ್ಲಿ ಈ ಬೆಳೆ, ಸಮಸ್ಯೆ ಮತ್ತು ಪ್ರದೇಶಕ್ಕೆ ಸೂಕ್ತ ಉತ್ಪನ್ನ ದೃಢಪಟ್ಟಿಲ್ಲ. ಸ್ಥಳೀಯ ಕೃಷಿ ತಜ್ಞರಿಂದ ಪ್ರಸ್ತುತ ನೋಂದಣಿ ಪರಿಶೀಲಿಸಿ.",
+      "searchOffline": "ಅಧಿಕೃತ ಲೇಬಲ್ ಅನ್ನು ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ದೃಢಪಡಿಸಲಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ ಸ್ಥಳೀಯ ತಜ್ಞರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+      "researchOffline": "ಆನ್‌ಲೈನ್ ಹುಡುಕಾಟ ಲಭ್ಯವಿಲ್ಲ. ಸಾಮಾನ್ಯ ಸಲಹೆ ಮತ್ತು ಉಳಿಸಿದ ಮೂಲಗಳನ್ನು ನೋಡಬಹುದು."
+    },
     "plantDetail": {
       "title": "ಸಸ್ಯದ ಟೈಮ್‌ಲೈನ್",
       "backToPlants": "ನನ್ನ ಸಸ್ಯಗಳಿಗೆ ಹಿಂದಿರುಗಿ",
@@ -1257,9 +1370,7 @@
           "ಸೋಂಕಿತ ಬೀಜಗಳು ಅಥವಾ ನಾಟಿ ಸಸಿಗಳು"
         ],
         "treatment": [
-          "ಸೋಂಕಿತ ಎಲೆಗಳನ್ನು ತಕ್ಷಣ ತೆಗೆದು ನಾಶಪಡಿಸಿ",
-          "ತಾಮ್ರ ಆಧಾರಿತ ಶಿಲೀಂಧ್ರನಾಶಕ ಅಥವಾ ಕ್ಲೋರೋಥಲೋನಿಲ್ ಬಳಸಿ",
-          "ಸಾವಯವ ಪರ್ಯಾಯವಾಗಿ ಬೇವಿನ ಎಣ್ಣೆ ಬಳಸಿ",
+          "ಸ್ಥಳೀಯ ಕೃಷಿ ತಜ್ಞರಿಂದ ರೋಗನಿರ್ಣಯ ದೃಢಪಡಿಸಿಕೊಳ್ಳಿ. ನಿಮ್ಮ ಪ್ರದೇಶದ ಉತ್ಪನ್ನ ಲೇಬಲ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಲು AgriSight ಅನ್ನು ಕೇಳಿ.",
           "ಸಸ್ಯಗಳ ಸುತ್ತ ಗಾಳಿಯ ಸಂಚಾರ ಸುಧಾರಿಸಿ",
           "ಎಲೆಗಳ ಬದಲು ಮಣ್ಣಿನ ಮಟ್ಟದಲ್ಲಿ ನೀರು ಹಾಕಿ",
           "ಮಣ್ಣು ಚಿಮ್ಮದಂತೆ ಮಣ್ಣಿನ ಹೊದಿಕೆ ಬಳಸಿ"
@@ -1293,9 +1404,7 @@
           "ಗಾಳಿಯಿಂದ ದೂರಕ್ಕೆ ಹರಡುವ ಬೀಜಾಣುಗಳು"
         ],
         "treatment": [
-          "ತೀವ್ರ ಸೋಂಕಿತ ಸಸ್ಯಗಳನ್ನು ತಕ್ಷಣ ತೆಗೆದು ನಾಶಪಡಿಸಿ",
-          "ಕ್ಲೋರೋಥಲೋನಿಲ್, ಮ್ಯಾಂಕೋಜೆಬ್ ಅಥವಾ ತಾಮ್ರ ಹೊಂದಿರುವ ಶಿಲೀಂಧ್ರನಾಶಕ ಬಳಸಿ",
-          "ಸಾವಯವ ಆಯ್ಕೆ: ತಾಮ್ರ ಆಧಾರಿತ ಶಿಲೀಂಧ್ರನಾಶಕಗಳು (ಸೀಮಿತ ಪರಿಣಾಮ)",
+          "ಸ್ಥಳೀಯ ಕೃಷಿ ತಜ್ಞರಿಂದ ರೋಗನಿರ್ಣಯ ದೃಢಪಡಿಸಿಕೊಳ್ಳಿ. ನಿಮ್ಮ ಪ್ರದೇಶದ ಉತ್ಪನ್ನ ಲೇಬಲ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಲು AgriSight ಅನ್ನು ಕೇಳಿ.",
           "ಸೋಂಕಿತ ಸಸ್ಯಗಳನ್ನು ಗೊಬ್ಬರಕ್ಕೆ ಹಾಕಬೇಡಿ; ಚೀಲದಲ್ಲಿ ಸಂಗ್ರಹಿಸಿ ವಿಲೇವಾರಿ ಮಾಡಿ",
           "ಸೋಂಕಿತ ಸಸ್ಯಗಳನ್ನು ಮುಟ್ಟಿದ ನಂತರ ಉಪಕರಣಗಳನ್ನು ಸೋಂಕುರಹಿತಗೊಳಿಸಿ"
         ],
@@ -1305,7 +1414,6 @@
           "ಉತ್ತಮ ಗಾಳಿಯ ಸಂಚಾರ ಇರಲಿ",
           "ತಾನಾಗಿಯೇ ಬೆಳೆದ ಆಲೂಗಡ್ಡೆ ಮತ್ತು ಟೊಮ್ಯಾಟೊ ಸಸ್ಯಗಳನ್ನು ತೆಗೆದುಹಾಕಿ",
           "ಹವಾಮಾನ ಗಮನಿಸಿ; ತಂಪಾದ ಒದ್ದೆ ಅವಧಿಯಲ್ಲಿ ಬೇಗ ಕ್ರಮವಹಿಸಿ",
-          "ಲಕ್ಷಣಗಳು ಕಾಣುವ ಮೊದಲು ತಡೆಗಟ್ಟುವ ಶಿಲೀಂಧ್ರನಾಶಕ ಬಳಸಿ",
           "ಸೋಂಕಿತ ಸಸ್ಯಗಳಿಂದ ಬೀಜಗಳನ್ನು ಉಳಿಸಬೇಡಿ"
         ]
       }

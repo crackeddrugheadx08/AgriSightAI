@@ -12,6 +12,8 @@ fi
 
 "$PYTHON" - "$PWD" <<'PYTHON_CODE'
 import json
+import getpass
+import os
 import socket
 import subprocess
 import sys
@@ -20,6 +22,10 @@ import urllib.request
 from pathlib import Path
 
 project = Path(sys.argv[1])
+sys.path.insert(0, str(project / "backend"))
+from launcher_revision import backend_revision, current_api
+
+expected_revision = backend_revision()
 website = "http://127.0.0.1:8000/"
 process = None
 
@@ -31,10 +37,13 @@ def ready():
         ) as response:
             data = json.load(response)
 
-        return (
-            data.get("message") == "AgriSightAI API is running"
-            and data.get("demo_mode") is False
-        )
+        if not current_api(data, expected_revision):
+            return False
+
+        with urllib.request.urlopen(
+            website + "api/plants", timeout=2
+        ) as response:
+            return isinstance(json.load(response).get("plants"), list)
     except Exception:
         return False
 
@@ -58,13 +67,24 @@ try:
 
     else:
         with socket.socket() as connection:
+            connection.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
             try:
                 connection.bind(("127.0.0.1", 8000))
-            except OSError:
+            except OSError as error:
                 raise RuntimeError(
-                    "Port 8000 is occupied, but AgriSightAI is not ready.\n"
-                    "Check the existing backend terminal before trying again."
-                )
+                    f"Could not bind port 8000: {error}.\n"
+                    "If an older AgriSightAI server is running, stop it and relaunch."
+                ) from error
+
+        server_env = os.environ.copy()
+        if not server_env.get("GEMINI_API_KEY"):
+            try:
+                with open("/dev/tty", "w") as terminal:
+                    key = getpass.getpass("Gemini API key (hidden, Enter to skip): ", stream=terminal)
+                if key.strip():
+                    server_env["GEMINI_API_KEY"] = key.strip()
+            except (OSError, EOFError):
+                pass
 
         print("Starting AgriSightAI. Waiting for the model to load...")
 
@@ -80,6 +100,7 @@ try:
                 "8000",
             ],
             cwd=project / "backend",
+            env=server_env,
         )
 
         deadline = time.monotonic() + 120

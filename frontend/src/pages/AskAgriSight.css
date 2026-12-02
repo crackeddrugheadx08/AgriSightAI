@@ -1,0 +1,45 @@
+.ask-card { margin: 1rem 0; border: 1px solid #dce3d8; border-radius: 10px; background: #f8faef; }
+.ask-card > summary { cursor: pointer; padding: 0.75rem; font-weight: 700; color: #2d6337; }
+.ask-panel { padding: 0 0.75rem 0.75rem; }
+.ask-card label { display: block; margin-top: 1rem; font-weight: 650; }
+.ask-card textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 0.4rem;
+  padding: 0.75rem;
+  border: 1px solid #9aab9d;
+  border-radius: 8px;
+  font: inherit;
+  resize: vertical;
+}
+.ask-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+#ask-privacy { margin: 0.4rem 0 1rem; font-size: 0.875rem; }
+.ask-answer { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid #dce3d8; text-align: left; }
+.ask-answer h3 { margin: 1rem 0 0.4rem; }
+.ask-answer .ask-submitted-question { margin-top: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.ask-answer-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.ask-answer-heading h4 { margin: 0; }
+.ask-citation { font-size: 0.85em; white-space: nowrap; }
+.ask-request-id { font-size: 0.8em; color: #516257; }
+.ask-location { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: end; margin: 0.5rem 0 1rem; }
+.ask-location label { flex: 1 1 8rem; margin: 0; }
+.ask-location input { display: block; width: 100%; min-width: 0; box-sizing: border-box; font: inherit; padding: 0.4rem; border: 1px solid #9aab9d; border-radius: 6px; }
+.ask-answer li + li { margin-top: 0.4rem; }
+.ask-answer summary { margin-top: 0.75rem; cursor: pointer; }
+.ask-transcript { position: relative; max-height: 58vh; overflow-y: auto; overscroll-behavior: contain; scrollbar-gutter: stable; }
+.ask-answer { padding: 1rem .65rem; line-height: 1.55; overflow-wrap: anywhere; }
+.ask-section { margin: .65rem 0; overflow-x: auto; }
+.ask-section p, .ask-section ol, .ask-section ul { margin: .4rem 0; }
+.ask-section ol, .ask-section ul, .ask-sources ul { padding-inline-start: 1.5rem; }
+.ask-section table { border-collapse: collapse; font-size: .9rem; }
+.ask-section td, .ask-section th { border: 1px solid #c9d8cb; padding: .35rem; text-align: start; }
+.ask-sources { margin-top: .85rem; }
+.ask-sources h5, .ask-sources ul { margin-block: .25rem; }
+.ask-citation, .ask-sources { font-size: .85rem; white-space: normal; }
+.ask-send { display: flex; align-items: center; gap: .8rem; justify-content: space-between; margin-top: .45rem; }
+.ask-send #ask-privacy { margin: 0; text-align: start; }
+.ask-composer { padding-block: .6rem; }
+.results-grid > *, .ask-transcript { min-width: 0; }
+@media (min-width: 900px) { .results-grid:has(.ask-card[open]) { grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); } }
+@media (max-width: 600px) { .ask-transcript { max-height: 52dvh; } .ask-answer { padding-inline: .2rem; } }

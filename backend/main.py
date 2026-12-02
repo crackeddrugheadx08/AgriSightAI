@@ -10,6 +10,10 @@ import uuid
 
 from database import save_scan, get_all_scans, get_scan_by_id, delete_scan, create_plant, get_all_plants, get_plant_by_id, assign_scan_to_plant, create_plant_and_assign_scan, unassign_scan, get_scans_by_plant, NotFoundError
 from model import predict, is_demo_mode
+from ask_agrisight import AskQuestion, answer_question
+from launcher_revision import backend_revision
+
+LOADED_REVISION = backend_revision()
 
 app = FastAPI(title="AgriSightAI API", version="1.0.0")
 
@@ -48,7 +52,8 @@ async def root():
     return {
         "message": "AgriSightAI API is running",
         "demo_mode": is_demo_mode(),
-        "version": "1.0.0"
+        "version": "1.0.0",
+        "backend_revision": LOADED_REVISION,
     }
 
 @app.post("/predict")
@@ -138,6 +143,16 @@ async def delete_scan_endpoint(scan_id: int):
         raise HTTPException(status_code=500, detail="Failed to delete scan")
 
     return {"message": "Scan deleted successfully"}
+
+
+@app.post("/scans/{scan_id}/ask")
+def ask_about_scan(scan_id: int, question: AskQuestion):
+    scan = get_scan_by_id(scan_id)
+    if scan is None:
+        raise HTTPException(status_code=404, detail="Scan not found")
+    timeline = get_scans_by_plant(scan["plant_id"]) if scan.get("plant_id") else [scan]
+    records = [{"date": row["created_at"], "prediction": row["disease_name"]} for row in timeline[:8]]
+    return answer_question(scan["disease_name"], question, records)
 
 import logging
 logging.basicConfig(level=logging.INFO)

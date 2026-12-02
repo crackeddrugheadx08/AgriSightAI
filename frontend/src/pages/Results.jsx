@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react'
 import { useParams, Link, useLocation } from 'react-router-dom'
 import { request, normalizeScan, imageUrl } from '../api'
+import AskAgriSight from './AskAgriSight'
 import { useLanguage } from '../context/LanguageContext'
 
 const Results = () => {
@@ -243,19 +244,15 @@ const Results = () => {
     setActiveAudio(null)
   }, [])
 
-  // Speak function
-  const speak = useCallback(() => {
+  const speakText = useCallback((text, section) => {
     if (typeof window === 'undefined' || !window.speechSynthesis) return
-    if (!scan) return
+    if (!text) return
 
     const voice = getVoice()
     if (!voice) {
       alert(t('results.audio.unavailable'))
       return
     }
-
-    const text = buildSpeechText()
-    if (!text) return
 
     // Stop any current playback first
     stop()
@@ -276,54 +273,16 @@ const Results = () => {
     utterance.onerror = finish
     utteranceRef.current = utterance
     setSpeaking(true)
-    setActiveAudio('summary')
+    setActiveAudio(section)
     try {
       window.speechSynthesis.speak(utterance)
     } catch {
       finish()
     }
-  }, [scan, getVoice, buildSpeechText, t, stop])
+  }, [getVoice, t, stop])
 
-  // Speak details function
-  const speakDetails = useCallback(() => {
-    if (typeof window === 'undefined' || !window.speechSynthesis) return
-    if (!scan) return
-
-    const voice = getVoice()
-    if (!voice) {
-      alert(t('results.audio.unavailable'))
-      return
-    }
-
-    const text = buildSpeechTextDetails()
-    if (!text) return
-
-    // Stop any current playback first
-    stop()
-
-    const utterance = new SpeechSynthesisUtterance(text)
-    utterance.voice = voice
-    utterance.lang = voice.lang
-    utterance.rate = 0.95
-    utterance.pitch = 1
-
-    const finish = () => {
-      if (utteranceRef.current !== utterance) return
-      utteranceRef.current = null
-      setSpeaking(false)
-      setActiveAudio(null)
-    }
-    utterance.onend = finish
-    utterance.onerror = finish
-    utteranceRef.current = utterance
-    setSpeaking(true)
-    setActiveAudio('details')
-    try {
-      window.speechSynthesis.speak(utterance)
-    } catch {
-      finish()
-    }
-  }, [scan, getVoice, buildSpeechTextDetails, t, stop])
+  const speak = () => speakText(buildSpeechText(), 'summary')
+  const speakDetails = () => speakText(buildSpeechTextDetails(), 'details')
 
   // Cleanup on unmount, language change, or scan change
   useEffect(() => {
@@ -475,6 +434,17 @@ const Results = () => {
                 </span>
               </div>
             </div>
+
+            {String(scan.id) === scanId && (
+              <AskAgriSight
+                key={scanId + ':' + language}
+                scan={scan}
+                audioAvailable={audioAvailable}
+                listening={activeAudio === 'ask'}
+                onListen={text => speakText(text, 'ask')}
+                onStop={stop}
+              />
+            )}
 
             {/* Quick Actions */}
             <div className="result-actions">

@@ -5,3 +5,4 @@ numpy>=1.24.3
 pillow>=10.1.0
 sqlite3
 aiofiles==23.2.1
+certifi
